@@ -1,18 +1,13 @@
 import { useMemo, useState } from 'react'
+import products from './data/products.json'
 import { ArrowRight, ArrowUpRight, Box, Search, Menu, X, Wrench, Package, Printer, ChevronRight } from 'lucide-react'
 
-const categories = ['Wszystkie', 'Milwaukee', 'Parkside', 'DeWalt', 'Organizacja warsztatu', 'Dom i meble']
-const products = [
-  { id: 1, name: 'Uchwyt na ładowarkę Milwaukee', category: 'Milwaukee', desc: 'Praktyczny uchwyt ścienny na ładowarkę. Porządek na stanowisku i szybki dostęp do sprzętu.', price: '—', image: 'https://images.unsplash.com/photo-1581092918056-0c4c3?auto=format&fit=crop&w=900&q=85', badge: 'Bestseller', allegro: '' },
-  { id: 2, name: 'Organizer akumulatorów Parkside', category: 'Parkside', desc: 'Miejsce na akumulatory i osprzęt. Modułowa organizacja przestrzeni warsztatowej.', price: '—', image: 'https://images.unsplash.com/photo-1581244277943-fe4a9c777189?auto=format&fit=crop&w=900&q=85', badge: 'Praktyczne', allegro: '' },
-  { id: 3, name: 'Uchwyt narzędziowy DeWalt', category: 'DeWalt', desc: 'Solidny uchwyt do uporządkowania narzędzi i wykorzystania wolnej przestrzeni na ścianie.', price: '—', image: 'https://images.unsplash.com/photo-1581147036324-c1c89c2c8a4d?auto=format&fit=crop&w=900&q=85', badge: 'Warsztat', allegro: '' },
-  { id: 4, name: 'Zestaw haczyków i wieszaków', category: 'Organizacja warsztatu', desc: 'Drobne elementy, które pomagają utrzymać porządek w garażu, warsztacie i domu.', price: '—', image: 'https://images.unsplash.com/photo-1581783898377-1c85bf937affe?auto=format&fit=crop&w=900&q=85', badge: 'Organizacja', allegro: '' },
-]
+const categories = ['Wszystkie', ...new Set(products.map(p => p.category))]
 function App() {
   const [category, setCategory] = useState('Wszystkie')
   const [query, setQuery] = useState('')
   const [mobileOpen, setMobileOpen] = useState(false)
-  const filtered = useMemo(() => products.filter(p => (category === 'Wszystkie' || p.category === category) && (p.name + p.desc + p.category).toLowerCase().includes(query.toLowerCase())), [category, query])
+  const filtered = useMemo(() => products.filter(p => (category === 'Wszystkie' || p.category === category) && (p.name + p.description + p.category).toLowerCase().includes(query.toLowerCase())), [category, query])
   return <div className="site-shell">
     <div className="topline"><span>PROJEKTUJEMY PRAKTYCZNE ROZWIĄZANIA</span><span>DRUK 3D • FUNKCJONALNOŚĆ • PORZĄDEK</span></div>
     <header className="header">
@@ -28,7 +23,7 @@ function App() {
       <section className="trust-strip"><div><Wrench/><span>Funkcjonalne projekty</span></div><div><Printer/><span>Druk 3D FDM</span></div><div><Package/><span>Praktyczne akcesoria</span></div><div><Box/><span>Porządek w warsztacie</span></div></section>
       <section className="products-section" id="sklep"><div className="section-head"><div><div className="eyebrow">POZNAJ NASZĄ OFERTĘ</div><h2>Rozwiązania, które<br/><em>ułatwiają pracę.</em></h2></div><p>Wybierz kategorię i znajdź akcesoria dopasowane do Twoich narzędzi i przestrzeni.</p></div>
         <div className="shop-tools"><div className="filters">{categories.map(c=><button key={c} className={category===c?'filter active':'filter'} onClick={()=>setCategory(c)}>{c}</button>)}</div><label className="search"><Search size={17}/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Szukaj produktu..."/></label></div>
-        <div className="product-grid">{filtered.map((p,i)=><article className="product-card" key={p.id}><div className="product-image"><img src={p.image} alt={p.name} onError={e=>{e.currentTarget.src='https://images.unsplash.com/photo-1581092918056-0c4c3?auto=format&fit=crop&w=900&q=85'}}/><span className="product-badge">{p.badge}</span><span className="product-number">0{i+1}</span></div><div className="product-info"><div className="product-category">{p.category}</div><h3>{p.name}</h3><p>{p.desc}</p><div className="product-bottom"><span className="price">{p.price}</span><a className="allegro-link" href={p.allegro || 'https://allegro.pl/'} target="_blank" rel="noreferrer">Kup na Allegro <ArrowUpRight size={16}/></a></div></div></article>)}</div>
+        <div className="product-grid">{filtered.map((p,i)=><article className="product-card" key={p.id}><div className="product-image">{p.image ? <img src={p.image} alt={p.name}/> : <div className="product-placeholder"><Package size={42}/><span>3D STEGER</span></div>}<span className="product-number">{String(i+1).padStart(2,'0')}</span></div><div className="product-info"><div className="product-category">{p.category}</div><h3>{p.name}</h3>{p.description && <p>{p.description}</p>}<div className="product-bottom"><span className="price">{p.price.toLocaleString('pl-PL',{minimumFractionDigits:2,maximumFractionDigits:2})} zł</span><a className="allegro-link" href={p.allegroUrl} target="_blank" rel="noreferrer">Kup na Allegro <ArrowUpRight size={16}/></a></div></div></article>)}</div>
         {filtered.length===0 && <div className="empty">Nie znaleziono produktów. Spróbuj zmienić wyszukiwanie.</div>}
       </section>
       <section className="about" id="onas"><div className="about-image"><img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1100&q=85" alt="Praca nad projektem"/></div><div className="about-copy"><div className="eyebrow">POZNAJ 3D STEGER</div><h2>Nie drukujemy<br/>dla samego <em>drukowania.</em></h2><p>Tworzymy przedmioty, które rozwiązują konkretne problemy. Od pomysłu i projektu, przez dobór materiału, aż po gotowy element, który trafia do Twojego warsztatu.</p><p>Stawiamy na użyteczność, dopracowane detale i sensowne wykorzystanie technologii druku 3D.</p><a className="text-link" href="#kontakt">Masz pomysł na produkt? Napisz do nas <ArrowRight size={17}/></a></div></section>
