@@ -21,10 +21,18 @@ function InstructionsPage() {
         <h1>Instrukcje i <em>bezpieczeństwo.</em></h1>
         <p className="instructions-intro">Wybierz produkt, aby pobrać instrukcję użytkowania i informacje dotyczące bezpieczeństwa.</p>
         <div className="manual-grid">
-          <a className="manual-card" href="/instrukcje/instrukcja_uchwyt_akumulatora_parkside_x12v_PROJEKT.pdf" download>
+          <article className="manual-card manual-card-languages">
             <div className="manual-card-product-image"><img src="https://a.allegroimg.com/original/1134b5/cea46b7941f191e174ca4266b3ae" alt="Uchwyt do akumulatorów baterii Parkside X12V – 4 miejsca"/></div>
-            <div className="manual-card-copy"><span>INSTRUKCJA / PARKSIDE</span><h2>Uchwyt do akumulatorów baterii Parkside X12V – 4 miejsca</h2><small><span>Pobierz instrukcję</span><ArrowUpRight size={16}/></small></div>
-          </a>
+            <div className="manual-card-copy"><span>INSTRUKCJA / PARKSIDE</span><h2>Uchwyt do akumulatorów baterii Parkside X12V – 4 miejsca</h2><small>Wybierz język instrukcji</small>
+              <div className="manual-language-links" aria-label="Wybierz język instrukcji">
+                <a href="/instrukcje/instrukcja_parkside_x12v_PL.pdf" download lang="pl" aria-label="Pobierz instrukcję po polsku">PL</a>
+                <a href="/instrukcje/instrukcja_parkside_x12v_EN.pdf" download lang="en" aria-label="Download English instructions">EN</a>
+                <a href="/instrukcje/instrukcja_parkside_x12v_CZ.pdf" download lang="cs" aria-label="Stáhnout návod v češtině">CZ</a>
+                <a href="/instrukcje/instrukcja_parkside_x12v_SK.pdf" download lang="sk" aria-label="Stiahnuť návod v slovenčine">SK</a>
+                <a href="/instrukcje/instrukcja_parkside_x12v_HU.pdf" download lang="hu" aria-label="Magyar nyelvű útmutató letöltése">HU</a>
+              </div>
+            </div>
+          </article>
         </div>
         <p className="instructions-note">Nie ma instrukcji do Twojego produktu? <a href="mailto:3dsteger@gmail.com?subject=Prośba%20o%20instrukcję">Napisz do nas.</a></p>
       </section>
