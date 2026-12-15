@@ -16,3 +16,14 @@
 /* Product thumbnail on instruction cards */
 .manual-card-product-image{width:112px;height:112px;flex:0 0 112px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#fff;border:1px solid #34383b}.manual-card-product-image img{display:block;width:100%;height:100%;object-fit:contain}.instructions-page .manual-card-product-image{width:132px;height:132px;flex-basis:132px}
 @media(max-width:700px){.manual-card-product-image{width:92px;height:92px;flex-basis:92px}.instructions-page .manual-card-product-image{width:100px;height:100px;flex-basis:100px}}
+
+/* Language selector revealed on instruction card hover/focus */
+.manual-card-languages{position:relative;overflow:hidden;transition:border-color .22s ease,background .22s ease,transform .22s ease,box-shadow .22s ease}
+.manual-card-languages:hover,.manual-card-languages:focus-within{border-color:var(--red);background:#202326;transform:translateY(-3px);box-shadow:0 12px 30px rgba(0,0,0,.22)}
+.manual-card-languages .manual-card-copy{min-width:0;flex:1}
+.manual-card-languages .manual-card-copy>small{display:block;color:var(--muted);font-size:10px;margin-top:8px}
+.manual-language-links{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px;opacity:0;max-height:0;overflow:hidden;transform:translateY(7px);transition:opacity .2s ease,max-height .25s ease,transform .2s ease}
+.manual-card-languages:hover .manual-language-links,.manual-card-languages:focus-within .manual-language-links{opacity:1;max-height:48px;transform:translateY(0)}
+.manual-language-links a{display:inline-flex;align-items:center;justify-content:center;min-width:35px;height:29px;padding:0 8px;border:1px solid #505458;color:#e8e8e8;font-size:9px;font-weight:700;letter-spacing:.5px;text-decoration:none;transition:background .18s ease,border-color .18s ease,color .18s ease}
+.manual-language-links a:hover,.manual-language-links a:focus-visible{background:var(--red);border-color:var(--red);color:#fff;outline:none}
+@media(hover:none),(max-width:700px){.manual-language-links{opacity:1;max-height:48px;transform:none}.manual-card-languages{align-items:flex-start}.manual-card-languages .manual-card-copy>small{margin-top:7px}}
