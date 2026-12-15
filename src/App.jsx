@@ -33,8 +33,7 @@ function InstructionsPage() {
   </div>
 }
 
-function App() {
-  if (window.location.pathname.replace(/\\/+$/, '') === '/instrukcje') return <InstructionsPage />;
+function HomePage() {
   const [category, setCategory] = useState('Wszystkie')
   const [query, setQuery] = useState('')
   const [mobileOpen, setMobileOpen] = useState(false)
@@ -63,4 +62,8 @@ function App() {
     <footer><a className="brand brand-symbol" href="#" aria-label="3D STEGER – strona główna"><span className="brand-mark"><img src="/logo-3dsteger.svg" alt="Logo 3D STEGER"/></span></a><span>© {new Date().getFullYear()} 3D STEGER. Wszystkie prawa zastrzeżone.</span><a href="mailto:3dsteger@gmail.com?subject=Kontakt%20-%203D%20STEGER">KONTAKT</a><a href="#top" onClick={()=>window.scrollTo({top:0,behavior:'smooth'})}>DO GÓRY ↑</a></footer>
   </div>
 }
+function App() {
+  return window.location.pathname.replace(/\/+$/, '') === '/instrukcje' ? <InstructionsPage /> : <HomePage />
+}
+
 export default App
