@@ -184,5 +184,23 @@
     ],
     "allegroUrl": "https://allegro.pl/oferta/17540404286",
     "offerId": "17540404286"
+  },
+  {
+    "id": "17432721470",
+    "name": "90x HACZYKI NA RYNNĘ do lampek świątecznych – czarne",
+    "category": "Dom i ogród",
+    "description": "Zestaw 90 sztuk haczyków do mocowania lampek świątecznych na rynnie. Czarne, drukowane 3D.",
+    "price": 47.9,
+    "currency": "PLN",
+    "stock": 418,
+    "image": "https://a.allegroimg.com/original/110937/e9206a31483c911d50ad80f63085",
+    "images": [
+      "https://a.allegroimg.com/original/110937/e9206a31483c911d50ad80f63085",
+      "https://a.allegroimg.com/original/11b744/80aaef5641a7846645e59b17985e",
+      "https://a.allegroimg.com/original/11fa8e/6744eb444403a2ca66ac51955729",
+      "https://a.allegroimg.com/original/1144aa/0c1b13a3421fb57421215cc414ff"
+    ],
+    "allegroUrl": "https://allegro.pl/oferta/17432721470",
+    "offerId": "17432721470"
   }
 ]
