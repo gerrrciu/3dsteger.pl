@@ -27,3 +27,9 @@
 .manual-language-links a{display:inline-flex;align-items:center;justify-content:center;min-width:35px;height:29px;padding:0 8px;border:1px solid #505458;color:#e8e8e8;font-size:9px;font-weight:700;letter-spacing:.5px;text-decoration:none;transition:background .18s ease,border-color .18s ease,color .18s ease}
 .manual-language-links a:hover,.manual-language-links a:focus-visible{background:var(--red);border-color:var(--red);color:#fff;outline:none}
 @media(hover:none),(max-width:700px){.manual-language-links{opacity:1;max-height:48px;transform:none}.manual-card-languages{align-items:flex-start}.manual-card-languages .manual-card-copy>small{margin-top:7px}}
+
+/* Site language selector */
+.language-picker{display:flex;align-items:center;gap:4px;margin-left:auto;margin-right:18px}
+.language-picker button{border:1px solid #393d40;background:transparent;color:#aeb1b3;padding:7px 8px;font-size:9px;font-weight:700;cursor:pointer;transition:.18s}
+.language-picker button:hover,.language-picker button.active{background:var(--red);border-color:var(--red);color:#fff}
+@media(max-width:700px){.language-picker{margin-left:auto;margin-right:12px;gap:2px}.language-picker button{padding:6px 6px;font-size:8px}.header{gap:7px}.brand-symbol{width:48px}}
