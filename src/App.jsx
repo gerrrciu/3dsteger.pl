@@ -13,7 +13,7 @@ function App() {
   return <div className="site-shell">
     <div className="topline"><span>PROJEKTUJEMY PRAKTYCZNE ROZWIĄZANIA</span><span>DRUK 3D • FUNKCJONALNOŚĆ • PORZĄDEK</span></div>
     <header className="header">
-      <a className="brand" href="#"><span className="brand-mark"><img src="/logo-3dsteger.svg" alt="Logo 3D STEGER"/></span><span>3D<span className="red">STEGER</span><small>MADE TO FIT YOUR WORKSHOP</small></span></a>
+      <a className="brand brand-symbol" href="#" aria-label="3D STEGER – strona główna"><span className="brand-mark"><img src="/logo-3dsteger.svg" alt="Logo 3D STEGER"/></span></a>
       <nav className={mobileOpen ? 'nav open' : 'nav'}><a href="#sklep" onClick={()=>setMobileOpen(false)}>Sklep</a><a href="#onas" onClick={()=>setMobileOpen(false)}>O marce</a><a href="#instrukcje" onClick={()=>setMobileOpen(false)}>Instrukcje</a><a href="#kontakt" onClick={()=>setMobileOpen(false)}>Kontakt</a></nav>
       <a className="header-cta" href="#sklep">Odkryj produkty <ArrowUpRight size={16}/></a>
       <button className="mobile-toggle" onClick={()=>setMobileOpen(!mobileOpen)} aria-label="Menu">{mobileOpen ? <X/> : <Menu/>}</button>
@@ -29,7 +29,7 @@ function App() {
       <section className="manuals" id="instrukcje"><div><div className="eyebrow">STREFA UŻYTKOWNIKA</div><h2>Instrukcje i <em>pliki.</em></h2><p>W jednym miejscu znajdziesz instrukcje montażu, dokumentację i materiały pomocnicze do naszych produktów.</p><a className="btn-outline" href="mailto:kontakt@3dsteger.pl?subject=Instrukcje%20i%20pliki">Zapytaj o instrukcję <ArrowUpRight size={16}/></a></div><div className="manual-icon"><Package size={66}/><span>DOCUMENTATION / 3D STEGER</span></div></section>
       <section className="contact" id="kontakt"><div><div className="eyebrow">JESTEŚMY DO DYSPOZYCJI</div><h2>Masz pytanie?<br/><em>Porozmawiajmy.</em></h2></div><div className="contact-right"><p>Potrzebujesz pomocy z doborem produktu, kompatybilnością lub instrukcją? Skontaktuj się z nami.</p><a className="btn-primary" href="mailto:kontakt@3dsteger.pl">Napisz do nas <ArrowUpRight size={17}/></a></div></section>
     </main>
-    <footer><a className="brand" href="#"><span className="brand-mark"><img src="/logo-3dsteger.svg" alt="Logo 3D STEGER"/></span><span>3D<span className="red">STEGER</span><small>MADE TO FIT YOUR WORKSHOP</small></span></a><span>© {new Date().getFullYear()} 3D STEGER. Wszystkie prawa zastrzeżone.</span><a href="#top" onClick={()=>window.scrollTo({top:0,behavior:'smooth'})}>DO GÓRY ↑</a></footer>
+    <footer><a className="brand brand-symbol" href="#" aria-label="3D STEGER – strona główna"><span className="brand-mark"><img src="/logo-3dsteger.svg" alt="Logo 3D STEGER"/></span></a><span>© {new Date().getFullYear()} 3D STEGER. Wszystkie prawa zastrzeżone.</span><a href="#top" onClick={()=>window.scrollTo({top:0,behavior:'smooth'})}>DO GÓRY ↑</a></footer>
   </div>
 }
 export default App
