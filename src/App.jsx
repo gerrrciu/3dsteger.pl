@@ -2,12 +2,14 @@ import { useMemo, useState } from 'react'
 import products from './data/products.json'
 import { ArrowRight, ArrowUpRight, Box, Search, Menu, X, Wrench, Package, Printer, ChevronRight } from 'lucide-react'
 
-const categories = ['Wszystkie', ...new Set(products.map(p => p.category))]
+const categories = ['Wszystkie', ...[...new Set(products.map(p => p.category))].sort((a, b) => a.localeCompare(b, 'pl', { sensitivity: 'base' }))]
 function App() {
   const [category, setCategory] = useState('Wszystkie')
   const [query, setQuery] = useState('')
   const [mobileOpen, setMobileOpen] = useState(false)
-  const filtered = useMemo(() => products.filter(p => (category === 'Wszystkie' || p.category === category) && (p.name + p.description + p.category).toLowerCase().includes(query.toLowerCase())), [category, query])
+  const filtered = useMemo(() => products
+    .filter(p => (category === 'Wszystkie' || p.category === category) && (p.name + p.description + p.category).toLowerCase().includes(query.toLowerCase()))
+    .sort((a, b) => a.name.localeCompare(b.name, 'pl', { sensitivity: 'base', numeric: true })), [category, query])
   return <div className="site-shell">
     <div className="topline"><span>PROJEKTUJEMY PRAKTYCZNE ROZWIĄZANIA</span><span>DRUK 3D • FUNKCJONALNOŚĆ • PORZĄDEK</span></div>
     <header className="header">
