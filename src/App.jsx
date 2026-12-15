@@ -14,7 +14,7 @@ const translations = {
     chooseLang:'Wybierz język instrukcji:', missing:'Nie ma instrukcji do Twojego produktu?', write:'Napisz do nas',
     rights:'WSZELKIE PRAWA ZASTRZEŻONE', home:'STRONA GŁÓWNA',
     trust1:'Praktyczne projekty', trust2:'Druk 3D', trust3:'Sprawdzone rozwiązania', trust4:'Produkcja w Polsce',
-    offer:'KATALOG PRODUKTÓW', headline2:'ułatwiają codzienną pracę.', intro:'Funkcjonalne akcesoria, uchwyty i organizery. Wybierz produkt i przejdź do oferty na Allegro.',
+    productsTitle1:'PRODUKTY KTÓRE', productsTitle2:'UŁATWIAJĄ CODZIENNĄ PRACĘ', intro:'Funkcjonalne akcesoria, uchwyty i organizery. Wybierz produkt i przejdź do oferty na Allegro.',
     search:'Szukaj produktu...', empty:'Nie znaleziono produktów.', buy:'Kup na Allegro',
     aboutEyebrow:'KIM JESTEŚMY', aboutTitle2:'przypadkowych', aboutTitle3:'rzeczy.', aboutP1:'Tworzymy praktyczne akcesoria, które rozwiązują konkretne problemy i pomagają lepiej zorganizować przestrzeń.', aboutP2:'Łączymy własne projekty, druk 3D i dbałość o funkcjonalność. Każdy produkt ma mieć realne zastosowanie.', idea:'Masz pomysł? Porozmawiajmy',
     manualTitle:'Instrukcje i', manualTitle2:'bezpieczeństwo', manualText:'Instrukcje użytkowania i ważne informacje dotyczące produktów 3D STEGER.',
@@ -29,7 +29,7 @@ const translations = {
     chooseLang:'Choose manual language:', missing:'Can’t find the manual for your product?', write:'Contact us',
     rights:'ALL RIGHTS RESERVED', home:'HOME',
     trust1:'Practical designs', trust2:'3D printing', trust3:'Proven solutions', trust4:'Made in Poland',
-    offer:'PRODUCT CATALOGUE', headline2:'make everyday work easier.', intro:'Functional accessories, mounts and organisers. Choose a product to view its offer on Allegro.',
+    productsTitle1:'PRODUCTS THAT', productsTitle2:'MAKE EVERYDAY WORK EASIER', intro:'Functional accessories, mounts and organisers. Choose a product to view its offer on Allegro.',
     search:'Search products...', empty:'No products found.', buy:'Buy on Allegro',
     aboutEyebrow:'WHO WE ARE', aboutTitle2:'random', aboutTitle3:'things.', aboutP1:'We create practical accessories that solve real problems and help keep your space organised.', aboutP2:'We combine original designs, 3D printing and a focus on functionality. Every product should have a real purpose.', idea:'Have an idea? Let’s talk',
     manualTitle:'Instructions &', manualTitle2:'safety', manualText:'User manuals and important information about 3D STEGER products.',
@@ -44,7 +44,7 @@ const translations = {
     chooseLang:'Vyberte jazyk návodu:', missing:'Nenašli jste návod ke svému produktu?', write:'Napište nám',
     rights:'VŠECHNA PRÁVA VYHRAZENA', home:'DOMŮ',
     trust1:'Praktické návrhy', trust2:'3D tisk', trust3:'Ověřená řešení', trust4:'Vyrobeno v Polsku',
-    offer:'KATALOG PRODUKTŮ', headline2:'usnadňují každodenní práci.', intro:'Praktické příslušenství, držáky a organizéry. Vyberte produkt a přejděte na nabídku na Allegro.',
+    productsTitle1:'PRODUKTY, KTERÉ', productsTitle2:'USNADŇUJÍ KAŽDODENNÍ PRÁCI', intro:'Praktické příslušenství, držáky a organizéry. Vyberte produkt a přejděte na nabídku na Allegro.',
     search:'Hledat produkt...', empty:'Nebyly nalezeny žádné produkty.', buy:'Koupit na Allegro',
     aboutEyebrow:'KDO JSME', aboutTitle2:'náhodné', aboutTitle3:'věci.', aboutP1:'Vytváříme praktické příslušenství, které řeší konkrétní problémy a pomáhá lépe uspořádat prostor.', aboutP2:'Spojujeme vlastní návrhy, 3D tisk a důraz na funkčnost. Každý produkt musí mít skutečné využití.', idea:'Máte nápad? Promluvme si',
     manualTitle:'Návody a', manualTitle2:'bezpečnost', manualText:'Návody k použití a důležité informace o produktech 3D STEGER.',
@@ -59,7 +59,7 @@ const translations = {
     chooseLang:'Vyberte jazyk návodu:', missing:'Nenašli ste návod k svojmu produktu?', write:'Napíšte nám',
     rights:'VŠETKY PRÁVA VYHRADENÉ', home:'DOMOV',
     trust1:'Praktické návrhy', trust2:'3D tlač', trust3:'Overené riešenia', trust4:'Vyrobené v Poľsku',
-    offer:'KATALÓG PRODUKTOV', headline2:'uľahčujú každodennú prácu.', intro:'Praktické príslušenstvo, držiaky a organizéry. Vyberte produkt a prejdite na ponuku na Allegro.',
+    productsTitle1:'PRODUKTY, KTORÉ', productsTitle2:'UĽAHČUJÚ KAŽDODENNÚ PRÁCU', intro:'Praktické príslušenstvo, držiaky a organizéry. Vyberte produkt a prejdite na ponuku na Allegro.',
     search:'Hľadať produkt...', empty:'Nenašli sa žiadne produkty.', buy:'Kúpiť na Allegro',
     aboutEyebrow:'KTO SME', aboutTitle2:'náhodné', aboutTitle3:'veci.', aboutP1:'Vytvárame praktické príslušenstvo, ktoré rieši konkrétne problémy a pomáha lepšie usporiadať priestor.', aboutP2:'Spájame vlastné návrhy, 3D tlač a dôraz na funkčnosť. Každý produkt má mať skutočné využitie.', idea:'Máte nápad? Porozprávajme sa',
     manualTitle:'Návody a', manualTitle2:'bezpečnosť', manualText:'Návody na používanie a dôležité informácie o produktoch 3D STEGER.',
@@ -74,7 +74,7 @@ const translations = {
     chooseLang:'Válasszon nyelvet:', missing:'Nem találja a termékéhez tartozó útmutatót?', write:'Írjon nekünk',
     rights:'MINDEN JOG FENNTARTVA', home:'FŐOLDAL',
     trust1:'Praktikus tervek', trust2:'3D nyomtatás', trust3:'Bevált megoldások', trust4:'Lengyel gyártás',
-    offer:'TERMÉKKATALÓGUS', headline2:'megkönnyítik a mindennapi munkát.', intro:'Praktikus kiegészítők, tartók és rendszerezők. Válasszon terméket, és tekintse meg az Allegro ajánlatát.',
+    productsTitle1:'TERMÉKEK, AMELYEK', productsTitle2:'MEGKÖNNYÍTIK A MINDENNAPOKAT', intro:'Praktikus kiegészítők, tartók és rendszerezők. Válasszon terméket, és tekintse meg az Allegro ajánlatát.',
     search:'Termék keresése...', empty:'Nincs találat.', buy:'Vásárlás az Allegro-n',
     aboutEyebrow:'KIK VAGYUNK', aboutTitle2:'véletlenszerű', aboutTitle3:'dolgokat.', aboutP1:'Praktikus kiegészítőket készítünk, amelyek konkrét problémákat oldanak meg és segítenek a tér rendezésében.', aboutP2:'Saját terveket, 3D nyomtatást és funkcionalitást ötvözünk. Minden terméknek valódi célt kell szolgálnia.', idea:'Van egy ötlete? Beszéljünk',
     manualTitle:'Útmutatók és', manualTitle2:'biztonság', manualText:'Használati útmutatók és fontos információk a 3D STEGER termékekről.',
@@ -148,7 +148,7 @@ function HomePage({lang,onChange}) {
     </header>
     <main>
       <section className="trust-strip"><div><Wrench/><span>{t.trust1}</span></div><div><Printer/><span>{t.trust2}</span></div><div><Package/><span>{t.trust3}</span></div><div><Box/><span>{t.trust4}</span></div></section>
-      <section className="products-section" id="sklep"><div className="section-head"><div><div className="eyebrow">{t.offer}</div><h2>3D STEGER<br/><em>{t.headline2}</em></h2></div><p>{t.intro}</p></div>
+      <section className="products-section" id="sklep"><div className="section-head"><div><h2>{t.productsTitle1}<br/><em>{t.productsTitle2}</em></h2></div><p>{t.intro}</p></div>
         <div className="shop-tools"><div className="filters">{categories.map(c=><button key={c} className={category===c?'filter active':'filter'} onClick={()=>setCategory(c)}>{categoryNames[lang][c]||c}</button>)}</div><label className="search"><Search size={17}/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder={t.search}/></label></div>
         <div className="product-grid">{filtered.map((p,i)=><article className="product-card" key={p.id}><div className="product-image">{p.image?<img src={p.image} alt={p.name}/>:<div className="product-placeholder"><Package size={42}/><span>3D STEGER</span></div>}<span className="product-number">{String(i+1).padStart(2,'0')}</span></div><div className="product-info"><div className="product-category">{categoryNames[lang][p.category]||p.category}</div><h3>{p.name}</h3>{p.description&&<p>{p.description}</p>}<div className="product-bottom"><span className="price">{p.price.toLocaleString('pl-PL',{minimumFractionDigits:2,maximumFractionDigits:2})} zł</span><a className="allegro-link" href={p.allegroUrl} target="_blank" rel="noreferrer">{t.buy} <ArrowUpRight size={16}/></a></div></div></article>)}</div>
         {filtered.length===0&&<div className="empty">{t.empty}</div>}
