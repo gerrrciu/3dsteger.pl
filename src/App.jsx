@@ -22,7 +22,7 @@ function InstructionsPage() {
         <p className="instructions-intro">Wybierz produkt, aby pobrać instrukcję użytkowania i informacje dotyczące bezpieczeństwa.</p>
         <div className="manual-grid">
           <a className="manual-card" href="/instrukcje/instrukcja_uchwyt_akumulatora_parkside_x12v_PROJEKT.pdf" download>
-            <div className="manual-card-icon"><Package size={30}/><span>PDF</span></div>
+            <div className="manual-card-product-image"><img src="https://a.allegroimg.com/original/1134b5/cea46b7941f191e174ca4266b3ae" alt="Uchwyt do akumulatorów baterii Parkside X12V – 4 miejsca"/></div>
             <div className="manual-card-copy"><span>INSTRUKCJA / PARKSIDE</span><h2>Uchwyt do akumulatorów baterii Parkside X12V – 4 miejsca</h2><small><span>Pobierz instrukcję</span><ArrowUpRight size={16}/></small></div>
           </a>
         </div>
