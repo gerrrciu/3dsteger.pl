@@ -116,11 +116,11 @@ function InstructionsPage({lang,onChange}) {
         <div className="manual-card-product-image"><img src="https://a.allegroimg.com/original/1134b5/cea46b7941f191e174ca4266b3ae" alt="Parkside X12V battery holder – 4 slots"/></div>
         <div className="manual-card-copy"><span>MANUAL / PARKSIDE</span><h2>Uchwyt do akumulatorów baterii Parkside X12V – 4 miejsca</h2><small>{t.chooseLang}</small>
           <div className="manual-language-links" aria-label={t.chooseLang}>
-            <a href="/instrukcje/instrukcja_parkside_x12v_PL.pdf" download lang="pl" aria-label="Pobierz instrukcję po polsku">PL</a>
-            <a href="/instrukcje/instrukcja_parkside_x12v_EN.pdf" download lang="en" aria-label="Download English instructions">EN</a>
-            <a href="/instrukcje/instrukcja_parkside_x12v_CZ.pdf" download lang="cs" aria-label="Stáhnout návod v češtině">CZ</a>
-            <a href="/instrukcje/instrukcja_parkside_x12v_SK.pdf" download lang="sk" aria-label="Stiahnuť návod v slovenčine">SK</a>
-            <a href="/instrukcje/instrukcja_parkside_x12v_HU.pdf" download lang="hu" aria-label="Magyar nyelvű útmutató letöltése">HU</a>
+            <a href="/instrukcje/parkside_x12v_uchwyt_4szt_PL.pdf" download lang="pl" aria-label="Pobierz instrukcję po polsku">PL</a>
+            <a href="/instrukcje/parkside_x12v_uchwyt_4szt_EN.pdf" download lang="en" aria-label="Download English instructions">EN</a>
+            <a href="/instrukcje/parkside_x12v_uchwyt_4szt_CZ.pdf" download lang="cs" aria-label="Stáhnout návod v češtině">CZ</a>
+            <a href="/instrukcje/parkside_x12v_uchwyt_4szt_SK.pdf" download lang="sk" aria-label="Stiahnuť návod v slovenčine">SK</a>
+            <a href="/instrukcje/parkside_x12v_uchwyt_4szt_HU.pdf" download lang="hu" aria-label="Magyar nyelvű útmutató letöltése">HU</a>
           </div>
         </div>
       </article></div>
