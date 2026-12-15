@@ -166,5 +166,23 @@
     "image": "https://a.allegroimg.com/original/115ada/275933dd4c599c3cc2632dbb969a",
     "allegroUrl": "https://allegro.pl/oferta/17301257042",
     "offerId": "17301257042"
+  },
+  {
+    "id": "17540404286",
+    "name": "Uchwyt do akumulatorów baterii Parkside X12V – 4 miejsca",
+    "category": "Parkside",
+    "description": "Listwa na 4 akumulatory Parkside X12V. Montaż na wkręty.",
+    "price": 29,
+    "currency": "PLN",
+    "stock": 9,
+    "image": "https://a.allegroimg.com/original/1134b5/cea46b7941f191e174ca4266b3ae",
+    "images": [
+      "https://a.allegroimg.com/original/1134b5/cea46b7941f191e174ca4266b3ae",
+      "https://a.allegroimg.com/original/11009a/6eac589342358d0ab70b62f92940",
+      "https://a.allegroimg.com/original/112ccc/d4f4a131427ea02b7dee2e699249",
+      "https://a.allegroimg.com/original/11acf1/f0320e314abe9f31248999e28001"
+    ],
+    "allegroUrl": "https://allegro.pl/oferta/17540404286",
+    "offerId": "17540404286"
   }
 ]
