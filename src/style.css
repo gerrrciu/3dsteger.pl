@@ -12,3 +12,7 @@
 
 /* Make the complete homepage instructions panel a single link */
 .manuals-link{color:inherit;text-decoration:none;cursor:pointer;transition:border-color .2s ease,background .2s ease,transform .2s ease}.manuals-link:hover{border-color:var(--red);background:linear-gradient(110deg,#222326,#17191b);transform:translateY(-2px)}.manuals-link:focus-visible{outline:2px solid var(--red);outline-offset:4px}.manuals-link>div{width:100%}
+
+/* Product thumbnail on instruction cards */
+.manual-card-product-image{width:112px;height:112px;flex:0 0 112px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#fff;border:1px solid #34383b}.manual-card-product-image img{display:block;width:100%;height:100%;object-fit:contain}.instructions-page .manual-card-product-image{width:132px;height:132px;flex-basis:132px}
+@media(max-width:700px){.manual-card-product-image{width:92px;height:92px;flex-basis:92px}.instructions-page .manual-card-product-image{width:100px;height:100px;flex-basis:100px}}
