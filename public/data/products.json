@@ -7,7 +7,7 @@
     "price": 69,
     "currency": "PLN",
     "stock": 100,
-    "image": null,
+    "image": "https://a.allegroimg.com/original/112ac0/e2bd7a394467a372d71babe7f208",
     "allegroUrl": "https://allegro.pl/oferta/19154400795",
     "offerId": "19154400795"
   },
@@ -19,7 +19,7 @@
     "price": 17.9,
     "currency": "PLN",
     "stock": 2,
-    "image": null,
+    "image": "https://a.allegroimg.com/original/11925b/ee4a49d343309888416efd9e3de6",
     "allegroUrl": "https://allegro.pl/oferta/19115438540",
     "offerId": "19115438540"
   },
@@ -31,7 +31,7 @@
     "price": 30,
     "currency": "PLN",
     "stock": 3,
-    "image": null,
+    "image": "https://a.allegroimg.com/original/1107f4/4a031bed4b12b1404bc8e06280c0",
     "allegroUrl": "https://allegro.pl/oferta/19115372383",
     "offerId": "19115372383"
   },
@@ -43,7 +43,7 @@
     "price": 8,
     "currency": "PLN",
     "stock": 10,
-    "image": null,
+    "image": "https://a.allegroimg.com/original/118ee4/e036ec2a40efb28122abcb78905f",
     "allegroUrl": "https://allegro.pl/oferta/19115363941",
     "offerId": "19115363941"
   },
@@ -55,7 +55,7 @@
     "price": 8,
     "currency": "PLN",
     "stock": 10,
-    "image": null,
+    "image": "https://a.allegroimg.com/original/118ee4/e036ec2a40efb28122abcb78905f",
     "allegroUrl": "https://allegro.pl/oferta/19115360421",
     "offerId": "19115360421"
   },
@@ -67,7 +67,7 @@
     "price": 29,
     "currency": "PLN",
     "stock": 6,
-    "image": null,
+    "image": "https://a.allegroimg.com/original/112957/a0c6ca87439c91efeaf9efab75cb",
     "allegroUrl": "https://allegro.pl/oferta/19115253990",
     "offerId": "19115253990"
   },
@@ -79,7 +79,7 @@
     "price": 13.5,
     "currency": "PLN",
     "stock": 20,
-    "image": null,
+    "image": "https://a.allegroimg.com/original/118706/8f2cd0804cad9619076066b6371f",
     "allegroUrl": "https://allegro.pl/oferta/18947628529",
     "offerId": "18947628529"
   },
@@ -91,7 +91,7 @@
     "price": 13.5,
     "currency": "PLN",
     "stock": 6,
-    "image": null,
+    "image": "https://a.allegroimg.com/original/116eed/6b50e87d4d2f8813e009be9d9220",
     "allegroUrl": "https://allegro.pl/oferta/18947555623",
     "offerId": "18947555623"
   },
@@ -103,7 +103,7 @@
     "price": 22.5,
     "currency": "PLN",
     "stock": 5,
-    "image": null,
+    "image": "https://a.allegroimg.com/original/11925b/ee4a49d343309888416efd9e3de6",
     "allegroUrl": "https://allegro.pl/oferta/18270000391",
     "offerId": "18270000391"
   },
@@ -115,7 +115,7 @@
     "price": 12.5,
     "currency": "PLN",
     "stock": 1,
-    "image": null,
+    "image": "https://a.allegroimg.com/original/114e8b/b14a9db4480eb0aefd51710e68d2",
     "allegroUrl": "https://allegro.pl/oferta/18233509759",
     "offerId": "18233509759"
   },
@@ -127,7 +127,7 @@
     "price": 24.95,
     "currency": "PLN",
     "stock": 2,
-    "image": null,
+    "image": "https://a.allegroimg.com/original/115ada/275933dd4c599c3cc2632dbb969a",
     "allegroUrl": "https://allegro.pl/oferta/18165933956",
     "offerId": "18165933956"
   },
@@ -139,7 +139,7 @@
     "price": 49.9,
     "currency": "PLN",
     "stock": 51,
-    "image": null,
+    "image": "https://a.allegroimg.com/original/118d22/ab893e164538b5d615eff6831ab2",
     "allegroUrl": "https://allegro.pl/oferta/18015237361",
     "offerId": "18015237361"
   },
@@ -151,7 +151,7 @@
     "price": 24.95,
     "currency": "PLN",
     "stock": 2,
-    "image": null,
+    "image": "https://a.allegroimg.com/original/11fdcd/88d0e5144ccca15650bbc94eb50b",
     "allegroUrl": "https://allegro.pl/oferta/17925244693",
     "offerId": "17925244693"
   },
@@ -163,7 +163,7 @@
     "price": 24.95,
     "currency": "PLN",
     "stock": 2,
-    "image": null,
+    "image": "https://a.allegroimg.com/original/119a90/2edcd0c7456197603c0c3d4d4dba",
     "allegroUrl": "https://allegro.pl/oferta/17925147002",
     "offerId": "17925147002"
   },
@@ -175,7 +175,7 @@
     "price": 6,
     "currency": "PLN",
     "stock": 5,
-    "image": null,
+    "image": "https://a.allegroimg.com/original/11f405/69ed1fd24115b6118c0807b319dc",
     "allegroUrl": "https://allegro.pl/oferta/17870854425",
     "offerId": "17870854425"
   },
@@ -187,7 +187,7 @@
     "price": 6,
     "currency": "PLN",
     "stock": 20,
-    "image": null,
+    "image": "https://a.allegroimg.com/original/1117a8/af04c30f432c8c0621a89df14eab",
     "allegroUrl": "https://allegro.pl/oferta/17870829260",
     "offerId": "17870829260"
   },
@@ -199,7 +199,7 @@
     "price": 6,
     "currency": "PLN",
     "stock": 3,
-    "image": null,
+    "image": "https://a.allegroimg.com/original/117718/a42d17e84c5797e6781576005af1",
     "allegroUrl": "https://allegro.pl/oferta/17869979210",
     "offerId": "17869979210"
   },
@@ -211,7 +211,7 @@
     "price": 24.95,
     "currency": "PLN",
     "stock": 5,
-    "image": null,
+    "image": "https://a.allegroimg.com/original/11925b/ee4a49d343309888416efd9e3de6",
     "allegroUrl": "https://allegro.pl/oferta/17673956191",
     "offerId": "17673956191"
   },
@@ -223,7 +223,7 @@
     "price": 55,
     "currency": "PLN",
     "stock": 2,
-    "image": null,
+    "image": "https://a.allegroimg.com/original/11889e/2c07e67d40bb85f8957d45dc5547",
     "allegroUrl": "https://allegro.pl/oferta/17586561093",
     "offerId": "17586561093"
   },
@@ -235,7 +235,7 @@
     "price": 29,
     "currency": "PLN",
     "stock": 9,
-    "image": null,
+    "image": "https://a.allegroimg.com/original/1134b5/cea46b7941f191e174ca4266b3ae",
     "allegroUrl": "https://allegro.pl/oferta/17540404286",
     "offerId": "17540404286"
   },
@@ -247,7 +247,7 @@
     "price": 30,
     "currency": "PLN",
     "stock": 7,
-    "image": null,
+    "image": "https://a.allegroimg.com/original/1107f4/4a031bed4b12b1404bc8e06280c0",
     "allegroUrl": "https://allegro.pl/oferta/17511423142",
     "offerId": "17511423142"
   },
@@ -259,7 +259,7 @@
     "price": 24.95,
     "currency": "PLN",
     "stock": 9,
-    "image": null,
+    "image": "https://a.allegroimg.com/original/11925b/ee4a49d343309888416efd9e3de6",
     "allegroUrl": "https://allegro.pl/oferta/17505669058",
     "offerId": "17505669058"
   },
@@ -271,7 +271,7 @@
     "price": 24.95,
     "currency": "PLN",
     "stock": 5,
-    "image": null,
+    "image": "https://a.allegroimg.com/original/1104cc/2b47c7ed4dd6b395fedbd1c56f0e",
     "allegroUrl": "https://allegro.pl/oferta/17492913317",
     "offerId": "17492913317"
   },
@@ -283,7 +283,7 @@
     "price": 10,
     "currency": "PLN",
     "stock": 15,
-    "image": null,
+    "image": "https://a.allegroimg.com/original/117feb/4e7405f74eb09255396e42f80047",
     "allegroUrl": "https://allegro.pl/oferta/17491293366",
     "offerId": "17491293366"
   },
@@ -295,7 +295,7 @@
     "price": 47.9,
     "currency": "PLN",
     "stock": 418,
-    "image": null,
+    "image": "https://a.allegroimg.com/original/110937/e9206a31483c911d50ad80f63085",
     "allegroUrl": "https://allegro.pl/oferta/17432721470",
     "offerId": "17432721470"
   },
@@ -307,7 +307,7 @@
     "price": 33,
     "currency": "PLN",
     "stock": 3,
-    "image": null,
+    "image": "https://a.allegroimg.com/original/119a16/683f3cb143f3b00f77186d221d5c",
     "allegroUrl": "https://allegro.pl/oferta/17301887704",
     "offerId": "17301887704"
   },
@@ -319,7 +319,7 @@
     "price": 24.95,
     "currency": "PLN",
     "stock": 5,
-    "image": null,
+    "image": "https://a.allegroimg.com/original/115ada/275933dd4c599c3cc2632dbb969a",
     "allegroUrl": "https://allegro.pl/oferta/17301257042",
     "offerId": "17301257042"
   },
@@ -331,7 +331,7 @@
     "price": 65,
     "currency": "PLN",
     "stock": 5,
-    "image": null,
+    "image": "https://a.allegroimg.com/original/1135c6/c2b2533a43d8a66e62cb16ac44c9",
     "allegroUrl": "https://allegro.pl/oferta/17301055438",
     "offerId": "17301055438"
   }
