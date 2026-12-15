@@ -6,6 +6,7 @@ const categories = ['Wszystkie', ...[...new Set(products.map(p => p.category))].
 
 const translations = {
   pl: {
+    aboutTitle1:'Nie drukujemy', 
     top1:'PRAKTYCZNE ROZWIĄZANIA DRUKOWANE W 3D', top2:'ZAPROJEKTOWANE I WYDRUKOWANE W POLSCE',
     shop:'Sklep', aboutNav:'O marce', instructions:'Instrukcje', contact:'Kontakt', discover:'Zobacz ofertę',
     back:'← Wróć na stronę główną', zone:'BAZA WIEDZY', pageTitle:'Instrukcje', pageTitle2:'i bezpieczeństwo',
@@ -20,6 +21,7 @@ const translations = {
     contactEyebrow:'MASZ PYTANIE?', question:'Porozmawiajmy', talk:'o Twoim pomyśle.', contactText:'Potrzebujesz pomocy, szukasz konkretnego rozwiązania lub masz pomysł na nowy produkt? Napisz do nas.'
   },
   en: {
+    aboutTitle1:'We don’t print', 
     top1:'PRACTICAL 3D-PRINTED SOLUTIONS', top2:'DESIGNED AND MADE IN POLAND',
     shop:'Shop', aboutNav:'About', instructions:'Instructions', contact:'Contact', discover:'Browse products',
     back:'← Back to homepage', zone:'KNOWLEDGE BASE', pageTitle:'Instructions', pageTitle2:'& safety',
@@ -34,6 +36,7 @@ const translations = {
     contactEyebrow:'HAVE A QUESTION?', question:'Let’s talk', talk:'about your idea.', contactText:'Need help, looking for a specific solution or have an idea for a new product? Get in touch.'
   },
   cs: {
+    aboutTitle1:'Netiskneme', 
     top1:'PRAKTICKÁ ŘEŠENÍ Z 3D TISKU', top2:'NAVRŽENO A VYROBENO V POLSKU',
     shop:'Obchod', aboutNav:'O značce', instructions:'Návody', contact:'Kontakt', discover:'Prohlédnout nabídku',
     back:'← Zpět na hlavní stránku', zone:'ZÁKLADNA ZNALOSTÍ', pageTitle:'Návody', pageTitle2:'a bezpečnost',
@@ -48,6 +51,7 @@ const translations = {
     contactEyebrow:'MÁTE DOTAZ?', question:'Promluvme si', talk:'o vašem nápadu.', contactText:'Potřebujete pomoc, hledáte konkrétní řešení nebo máte nápad na nový produkt? Napište nám.'
   },
   sk: {
+    aboutTitle1:'Netlačíme', 
     top1:'PRAKTICKÉ RIEŠENIA Z 3D TLAČE', top2:'NAVRHNUTÉ A VYROBENÉ V POĽSKU',
     shop:'Obchod', aboutNav:'O značke', instructions:'Návody', contact:'Kontakt', discover:'Pozrieť ponuku',
     back:'← Späť na hlavnú stránku', zone:'ZÁKLADŇA VEDOMOSTÍ', pageTitle:'Návody', pageTitle2:'a bezpečnosť',
@@ -62,6 +66,7 @@ const translations = {
     contactEyebrow:'MÁTE OTÁZKU?', question:'Porozprávajme sa', talk:'o vašom nápade.', contactText:'Potrebujete pomoc, hľadáte konkrétne riešenie alebo máte nápad na nový produkt? Napíšte nám.'
   },
   hu: {
+    aboutTitle1:'Nem nyomtatunk', 
     top1:'PRAKTIKUS, 3D NYOMTATOTT MEGOLDÁSOK', top2:'LENGYELORSZÁGBAN TERVEZVE ÉS GYÁRTVA',
     shop:'Webáruház', aboutNav:'Rólunk', instructions:'Útmutatók', contact:'Kapcsolat', discover:'Termékek megtekintése',
     back:'← Vissza a főoldalra', zone:'TUDÁSTÁR', pageTitle:'Útmutatók', pageTitle2:'és biztonság',
@@ -148,7 +153,7 @@ function HomePage({lang,onChange}) {
         <div className="product-grid">{filtered.map((p,i)=><article className="product-card" key={p.id}><div className="product-image">{p.image?<img src={p.image} alt={p.name}/>:<div className="product-placeholder"><Package size={42}/><span>3D STEGER</span></div>}<span className="product-number">{String(i+1).padStart(2,'0')}</span></div><div className="product-info"><div className="product-category">{categoryNames[lang][p.category]||p.category}</div><h3>{p.name}</h3>{p.description&&<p>{p.description}</p>}<div className="product-bottom"><span className="price">{p.price.toLocaleString('pl-PL',{minimumFractionDigits:2,maximumFractionDigits:2})} zł</span><a className="allegro-link" href={p.allegroUrl} target="_blank" rel="noreferrer">{t.buy} <ArrowUpRight size={16}/></a></div></div></article>)}</div>
         {filtered.length===0&&<div className="empty">{t.empty}</div>}
       </section>
-      <section className="about" id="onas"><div className="about-image"><img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1100&q=85" alt="Product design and workshop"/></div><div className="about-copy"><div className="eyebrow">{t.aboutEyebrow}</div><h2>We make<br/><em>{t.aboutTitle3}</em></h2><p>{t.aboutP1}</p><p>{t.aboutP2}</p><a className="text-link" href="#kontakt">{t.idea} <ArrowRight size={17}/></a></div></section>
+      <section className="about" id="onas"><div className="about-image"><img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1100&q=85" alt="Product design and workshop"/></div><div className="about-copy"><div className="eyebrow">{t.aboutEyebrow}</div><h2>{t.aboutTitle1}<br/>{t.aboutTitle2} <em>{t.aboutTitle3}</em></h2><p>{t.aboutP1}</p><p>{t.aboutP2}</p><a className="text-link" href="#kontakt">{t.idea} <ArrowRight size={17}/></a></div></section>
       <a className="manuals manuals-link" id="instrukcje" href="/instrukcje/" aria-label={t.instructions}><div><div className="eyebrow">{t.zone}</div><h2>{t.manualTitle} <em>{t.manualTitle2}</em></h2><p>{t.manualText}</p></div></a>
       <section className="contact" id="kontakt"><div><div className="eyebrow">{t.contactEyebrow}</div><h2>{t.question}<br/><em>{t.talk}</em></h2></div><div className="contact-right"><p>{t.contactText}</p><div className="contact-actions"><a className="btn-primary" href="mailto:3dsteger@gmail.com">{t.write} <ArrowUpRight size={17}/></a><a className="contact-email" href="mailto:3dsteger@gmail.com">3dsteger@gmail.com</a></div></div></section>
     </main>
