@@ -11,6 +11,7 @@ const translations = {
     shop:'Sklep', aboutNav:'O marce', instructions:'Instrukcje', contact:'Kontakt', discover:'Zobacz ofertę',
     back:'← Wróć na stronę główną', zone:'BAZA WIEDZY', pageTitle:'Instrukcje', pageTitle2:'i bezpieczeństwo',
     pageIntro:'Znajdziesz tutaj instrukcje użytkowania oraz informacje dotyczące bezpiecznego korzystania z produktów 3D STEGER.',
+safetyTitle:'Informacje dotyczące bezpieczeństwa', safetyIntro:'Uchwyt przeznaczony jest do przechowywania akumulatorów Parkside X12V. Używaj produktu zgodnie z przeznaczeniem i przed montażem sprawdź, czy podłoże jest odpowiednie.', safetyItems:['Maksymalna zalecana temperatura otoczenia: 40°C.','Produkt przeznaczony wyłącznie do użytku wewnątrz pomieszczeń. Nie używaj go na zewnątrz ani nie narażaj na deszcz, śnieg lub długotrwałą wilgoć.','Chroń produkt przed długotrwałym działaniem promieni słonecznych i źródeł ciepła.','Śruby dokręcaj ręcznie śrubokrętem. Nie używaj wkrętarki ani wiertarki.'], manufacturerTitle:'Producent', manufacturer:'Steger Gerard Stefaniak, ul. Wrocławska 79b, 63-200 Jarocin, Polska',
     chooseLang:'Wybierz język instrukcji:', missing:'Nie ma instrukcji do Twojego produktu?', write:'Napisz do nas',
     rights:'WSZELKIE PRAWA ZASTRZEŻONE', home:'STRONA GŁÓWNA',
     trust1:'Praktyczne projekty', trust2:'Druk 3D', trust3:'Sprawdzone rozwiązania', trust4:'Produkcja w Polsce',
@@ -26,6 +27,7 @@ const translations = {
     shop:'Shop', aboutNav:'About', instructions:'Instructions', contact:'Contact', discover:'Browse products',
     back:'← Back to homepage', zone:'KNOWLEDGE BASE', pageTitle:'Instructions', pageTitle2:'& safety',
     pageIntro:'Here you can find user manuals and information on how to use 3D STEGER products safely.',
+safetyTitle:'Safety information', safetyIntro:'This holder is designed for storing Parkside X12V batteries. Use the product only for its intended purpose and check that the mounting surface is suitable before installation.', safetyItems:['Maximum recommended ambient temperature: 40°C.','For indoor use only. Do not use outdoors or expose to rain, snow or prolonged moisture.','Protect the product from prolonged direct sunlight and sources of heat.','Tighten screws by hand using a screwdriver. Do not use a power screwdriver or drill.'], manufacturerTitle:'Manufacturer', manufacturer:'Steger Gerard Stefaniak, ul. Wrocławska 79b, 63-200 Jarocin, Poland',
     chooseLang:'Choose manual language:', missing:'Can’t find the manual for your product?', write:'Contact us',
     rights:'ALL RIGHTS RESERVED', home:'HOME',
     trust1:'Practical designs', trust2:'3D printing', trust3:'Proven solutions', trust4:'Made in Poland',
@@ -41,6 +43,8 @@ const translations = {
     shop:'Obchod', aboutNav:'O značce', instructions:'Návody', contact:'Kontakt', discover:'Prohlédnout nabídku',
     back:'← Zpět na hlavní stránku', zone:'ZÁKLADNA ZNALOSTÍ', pageTitle:'Návody', pageTitle2:'a bezpečnost',
     pageIntro:'Zde najdete návody k použití a informace o bezpečném používání produktů 3D STEGER.',
+safetyTitle:'Bezpečnostní informace', safetyIntro:'Tento držák je určen k uložení akumulátorů Parkside X12V. Používejte jej pouze k určenému účelu a před montáží ověřte, zda je montážní povrch vhodný.', safetyItems:['Maximální doporučená okolní teplota: 40 °C.','Pouze pro vnitřní použití. Nepoužívejte venku a nevystavujte dešti, sněhu ani dlouhodobé vlhkosti.','Chraňte výrobek před dlouhodobým přímým slunečním zářením a zdroji tepla.','Šrouby utahujte ručně šroubovákem. Nepoužívejte elektrický šroubovák ani vrtačku.'], manufacturerTitle:'Výrobce', manufacturer:'Steger Gerard Stefaniak, ul. Wrocławska 79b, 63-200 Jarocin, Polsko',
+safetyTitle:'Bezpečnostné informácie', safetyIntro:'Tento držiak je určený na uloženie akumulátorov Parkside X12V. Používajte ho iba na určený účel a pred montážou skontrolujte, či je montážny povrch vhodný.', safetyItems:['Maximálna odporúčaná teplota okolia: 40 °C.','Iba na použitie v interiéri. Nepoužívajte vonku a nevystavujte dažďu, snehu ani dlhodobej vlhkosti.','Chráňte výrobok pred dlhodobým priamym slnečným žiarením a zdrojmi tepla.','Skrutky doťahujte ručne skrutkovačom. Nepoužívajte elektrický skrutkovač ani vŕtačku.'], manufacturerTitle:'Výrobca', manufacturer:'Steger Gerard Stefaniak, ul. Wrocławska 79b, 63-200 Jarocin, Poľsko',
     chooseLang:'Vyberte jazyk návodu:', missing:'Nenašli jste návod ke svému produktu?', write:'Napište nám',
     rights:'VŠECHNA PRÁVA VYHRAZENA', home:'DOMŮ',
     trust1:'Praktické návrhy', trust2:'3D tisk', trust3:'Ověřená řešení', trust4:'Vyrobeno v Polsku',
@@ -71,6 +75,7 @@ const translations = {
     shop:'Webáruház', aboutNav:'Rólunk', instructions:'Útmutatók', contact:'Kapcsolat', discover:'Termékek megtekintése',
     back:'← Vissza a főoldalra', zone:'TUDÁSTÁR', pageTitle:'Útmutatók', pageTitle2:'és biztonság',
     pageIntro:'Itt találja a használati útmutatókat és a 3D STEGER termékek biztonságos használatával kapcsolatos információkat.',
+safetyTitle:'Biztonsági tájékoztató', safetyIntro:'Ez a tartó Parkside X12V akkumulátorok tárolására szolgál. A terméket kizárólag rendeltetésének megfelelően használja, és felszerelés előtt ellenőrizze, hogy a rögzítési felület megfelelő-e.', safetyItems:['Ajánlott maximális környezeti hőmérséklet: 40 °C.','Kizárólag beltéri használatra. Ne használja kültéren, és ne tegye ki esőnek, hónak vagy tartós nedvességnek.','Óvja a terméket a tartós közvetlen napfénytől és hőforrásoktól.','A csavarokat kézi csavarhúzóval húzza meg. Ne használjon elektromos csavarozót vagy fúrót.'], manufacturerTitle:'Gyártó', manufacturer:'Steger Gerard Stefaniak, ul. Wrocławska 79b, 63-200 Jarocin, Lengyelország',
     chooseLang:'Válasszon nyelvet:', missing:'Nem találja a termékéhez tartozó útmutatót?', write:'Írjon nekünk',
     rights:'MINDEN JOG FENNTARTVA', home:'FŐOLDAL',
     trust1:'Praktikus tervek', trust2:'3D nyomtatás', trust3:'Bevált megoldások', trust4:'Lengyel gyártás',
@@ -124,6 +129,12 @@ function InstructionsPage({lang,onChange}) {
           </div>
         </div>
       </article></div>
+      <section className="instructions-safety" aria-labelledby="instructions-safety-title">
+        <div className="eyebrow">{t.safetyTitle}</div>
+        <p>{t.safetyIntro}</p>
+        <ul>{t.safetyItems.map((item,i)=><li key={i}>{item}</li>)}</ul>
+        <div className="instructions-manufacturer"><strong>{t.manufacturerTitle}:</strong> {t.manufacturer}<br/><a href="mailto:3dsteger@gmail.com">3dsteger@gmail.com</a></div>
+      </section>
       <p className="instructions-note">{t.missing} <a href="mailto:3dsteger@gmail.com?subject=Product%20manual">{t.write}.</a></p>
     </section></main>
     <footer><a className="brand brand-symbol" href="/" aria-label="3D STEGER – homepage"><span className="brand-mark"><img src="/logo-3dsteger.svg" alt="3D STEGER"/></span></a><span>© {new Date().getFullYear()} 3D STEGER. {t.rights}</span><a href="mailto:3dsteger@gmail.com">{t.contact.toUpperCase()}</a><a href="/">{t.home} ↑</a></footer>
