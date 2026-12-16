@@ -17,22 +17,47 @@
 .manual-card-product-image{width:112px;height:112px;flex:0 0 112px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#fff;border:1px solid #34383b}.manual-card-product-image img{display:block;width:100%;height:100%;object-fit:contain}.instructions-page .manual-card-product-image{width:132px;height:132px;flex-basis:132px}
 @media(max-width:700px){.manual-card-product-image{width:92px;height:92px;flex-basis:92px}.instructions-page .manual-card-product-image{width:100px;height:100px;flex-basis:100px}}
 
-/* Language selector revealed on instruction card hover/focus */
-.manual-card-languages{position:relative;overflow:hidden;transition:border-color .22s ease,background .22s ease,transform .22s ease,box-shadow .22s ease}
-.manual-card-languages:hover,.manual-card-languages:focus-within{border-color:var(--red);background:#202326;transform:translateY(-3px);box-shadow:0 12px 30px rgba(0,0,0,.22)}
-.manual-card-languages .manual-card-copy{min-width:0;flex:1}
-.manual-card-languages .manual-card-copy>small{display:block;color:var(--muted);font-size:10px;margin-top:8px}
-.manual-language-links{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px;opacity:0;max-height:0;overflow:hidden;transform:translateY(7px);transition:opacity .2s ease,max-height .25s ease,transform .2s ease}
-.manual-card-languages:hover .manual-language-links,.manual-card-languages:focus-within .manual-language-links{opacity:1;max-height:48px;transform:translateY(0)}
-.manual-language-links a{display:inline-flex;align-items:center;justify-content:center;min-width:35px;height:29px;padding:0 8px;border:1px solid #505458;color:#e8e8e8;font-size:9px;font-weight:700;letter-spacing:.5px;text-decoration:none;transition:background .18s ease,border-color .18s ease,color .18s ease}
-.manual-language-links a:hover,.manual-language-links a:focus-visible{background:var(--red);border-color:var(--red);color:#fff;outline:none}
-@media(hover:none),(max-width:700px){.manual-language-links{opacity:1;max-height:48px;transform:none}.manual-card-languages{align-items:flex-start}.manual-card-languages .manual-card-copy>small{margin-top:7px}}
-
-/* Site language selector */
-.language-picker{display:flex;align-items:center;gap:4px;margin-left:auto;margin-right:18px}
-.language-picker button{border:1px solid #393d40;background:transparent;color:#aeb1b3;padding:7px 8px;font-size:9px;font-weight:700;cursor:pointer;transition:.18s}
-.language-picker button:hover,.language-picker button.active{background:var(--red);border-color:var(--red);color:#fff}
-@media(max-width:700px){.language-picker{margin-left:auto;margin-right:12px;gap:2px}.language-picker button{padding:6px 6px;font-size:8px}.header{gap:7px}.brand-symbol{width:48px}}
+.manual-search {
+  display:flex; align-items:center; gap:12px; padding:0 16px; max-width:850px;
+  background:var(--panel); border:1px solid #44484c; color:var(--muted); margin:0 0 20px;
+}
+.manual-search:focus-within { border-color:var(--red) }
+.manual-search input { flex:1; min-width:0; background:none; border:0; outline:none; color:var(--white); font:inherit; font-size:16px; padding:15px 0 }
+.manual-search input::placeholder { color:#b6b9bc }
+.manual-search output { font-size:13px; font-variant-numeric:tabular-nums }
+.instructions-page .manual-card-languages {
+  position:relative; display:grid; grid-template-columns:112px minmax(0,1fr);
+  grid-template-rows:1fr auto; gap:16px; padding:18px;
+}
+.instructions-page .manual-card-product-image { width:100%; height:auto; aspect-ratio:1 }
+.manual-card-languages:hover,.manual-card-languages:focus-within { border-color:var(--red); background:#202326 }
+.manual-card-languages .manual-card-copy>span { display:flex; align-items:center; gap:6px; font-size:11px; font-weight:700; color:#ff6268 }
+.instructions-page .manual-card-copy h2 { font-size:20px; margin:9px 0 0; overflow-wrap:anywhere; line-height:1.13 }
+.manual-card-copy h2 a::after { content:''; position:absolute; inset:0 }
+.manual-language-links { grid-column:1/-1; display:flex; align-items:center; gap:6px; flex-wrap:wrap }
+.manual-language-links small { flex:1; min-width:85px; font-size:12px; color:#c6c8ca }
+.manual-language-links a {
+  position:relative; display:grid; place-items:center; width:40px; height:40px;
+  border:1px solid #51565b; font-size:12px; font-weight:700; background:var(--panel);
+}
+.manual-language-links a.selected { border-color:var(--red) }
+.manual-language-links a:hover,.manual-language-links a:focus-visible { background:#bc1a24; color:white }
+.manual-card a:focus-visible { outline:2px solid white; outline-offset:2px }
+.instructions-safety summary { cursor:pointer; padding:12px 0; font-size:14px; font-weight:700 }
+.instructions-page h1 { overflow-wrap:anywhere }
+@media(max-width:940px) {
+  .instructions-page .manual-grid { grid-template-columns:1fr }
+  .instructions-page .manual-card-languages { grid-template-columns: min(28%,112px) minmax(0,1fr); gap:12px; padding:15px }
+}
+@media(max-width:470px) {
+  .manual-language-links small { flex-basis:100% }
+  .manual-language-links a { flex:1; height:44px; min-width:0 }
+  .instructions-page .manual-card-copy h2 { font-size:17px }
+  .instructions-page h1 { font-size:clamp(25px,6.6vw,32px) }
+}
+@media(prefers-reduced-motion:reduce) {
+  .manual-card-languages:hover { transform:none }
+}
 
 /* Basic product safety information on the instructions page */
 .instructions-safety{max-width:850px;margin-top:42px;padding:26px 28px;background:#17191b;border:1px solid #34383b}
@@ -44,3 +69,8 @@
 .instructions-manufacturer strong{color:#ddd}
 .instructions-manufacturer a{color:var(--red);text-decoration:underline;text-underline-offset:3px}
 @media(max-width:700px){.instructions-safety{padding:21px 18px;margin-top:30px}}
+.language-picker { display:flex; gap:2px }
+.language-picker button { background:transparent; color:#ddd; cursor:pointer; padding:0; border:0; width:clamp(31px,3vw,40px); height:38px; font-size:12px; font-weight:700 }
+.language-picker button:hover { background:#27292b }
+.language-picker button.active { background:#be1923; color:white }
+@media(max-width:1150px) { .header .header-cta { display:none } }
