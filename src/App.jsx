@@ -130,7 +130,7 @@ function InstructionsPage({lang,onChange}) {
         </div>
       </article></div>
       <section className="instructions-safety" aria-labelledby="instructions-safety-title">
-        <div className="eyebrow">{t.safetyTitle}</div>
+        <div className="eyebrow" id="instructions-safety-title">{t.safetyTitle}</div>
         <p>{t.safetyIntro}</p>
         <ul>{t.safetyItems.map((item,i)=><li key={i}>{item}</li>)}</ul>
         <div className="instructions-manufacturer"><strong>{t.manufacturerTitle}:</strong> {t.manufacturer}<br/><a href="mailto:3dsteger@gmail.com">3dsteger@gmail.com</a></div>
