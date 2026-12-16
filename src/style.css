@@ -33,3 +33,14 @@
 .language-picker button{border:1px solid #393d40;background:transparent;color:#aeb1b3;padding:7px 8px;font-size:9px;font-weight:700;cursor:pointer;transition:.18s}
 .language-picker button:hover,.language-picker button.active{background:var(--red);border-color:var(--red);color:#fff}
 @media(max-width:700px){.language-picker{margin-left:auto;margin-right:12px;gap:2px}.language-picker button{padding:6px 6px;font-size:8px}.header{gap:7px}.brand-symbol{width:48px}}
+
+/* Basic product safety information on the instructions page */
+.instructions-safety{max-width:850px;margin-top:42px;padding:26px 28px;background:#17191b;border:1px solid #34383b}
+.instructions-safety>.eyebrow{color:var(--red);margin-bottom:14px}
+.instructions-safety p,.instructions-safety li,.instructions-manufacturer{font-size:11px;line-height:1.85;color:var(--muted)}
+.instructions-safety ul{padding-left:19px;margin:12px 0 18px}
+.instructions-safety li{padding-left:4px;margin:5px 0}
+.instructions-manufacturer{padding-top:14px;border-top:1px solid var(--line)}
+.instructions-manufacturer strong{color:#ddd}
+.instructions-manufacturer a{color:var(--red);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:700px){.instructions-safety{padding:21px 18px;margin-top:30px}}
