@@ -1,4 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="3D STEGER">
-  <path fill="#d91e2b" stroke="#fff" stroke-width="1.5" d="M12 4Q32 0 52 4L62 15Q58 44 32 62Q6 44 2 15Z"/>
-  <path fill="#fff" transform="translate(-6.9 -7.3) scale(.058)" d="M 521,328 L 445,391 L 445,618 L 521,682 L 742,682 L 743,778 L 599,779 L 598,715 L 445,715 L 445,844 L 521,908 L 820,908 L 896,844 L 896,617 L 820,554 L 599,554 L 598,458 L 742,457 L 743,521 L 896,521 L 896,391 L 817,327 Z"/>
+  <style>
+    path { fill: #000 }
+    @media (prefers-color-scheme: dark) { path { fill: #fff } }
+  </style>
+  <path fill-rule="evenodd" d="M12 4Q32 0 52 4L62 15Q58 44 32 62Q6 44 2 15Z M 23.32,11.72 L 18.91,15.38 L 18.91,28.54 L 23.32,32.26 L 36.14,32.26 L 36.19,37.82 L 27.84,37.88 L 27.78,34.17 L 18.91,34.17 L 18.91,41.65 L 23.32,45.36 L 40.66,45.36 L 45.07,41.65 L 45.07,28.49 L 40.66,24.83 L 27.84,24.83 L 27.78,19.26 L 36.14,19.21 L 36.19,22.92 L 45.07,22.92 L 45.07,15.38 L 40.49,11.67 Z"/>
 </svg>
