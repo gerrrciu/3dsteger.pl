@@ -23,11 +23,11 @@ const translations = {
     chooseLang:'Wybierz język instrukcji:', missing:'Nie ma instrukcji do Twojego produktu?', write:'Napisz do nas',
     rights:'WSZELKIE PRAWA ZASTRZEŻONE', home:'STRONA GŁÓWNA',
     trust1:'Praktyczne projekty', trust2:'Druk 3D', trust3:'Sprawdzone rozwiązania', trust4:'Produkcja w Polsce',
-    productsTitle1:'PRODUKTY KTÓRE', productsTitle2:'UŁATWIAJĄ CODZIENNĄ PRACĘ', intro:'Funkcjonalne akcesoria, uchwyty i organizery. Wybierz produkt i przejdź do oferty na Allegro.',
+    productsTitle1:'PRODUKTY, KTÓRE', productsTitle2:'UŁATWIAJĄ CODZIENNĄ PRACĘ', intro:'Funkcjonalne akcesoria, uchwyty i organizery. Wybierz produkt i przejdź do oferty na Allegro.',
     search:'Szukaj produktu...', empty:'Nie znaleziono produktów.', buy:'Kup na Allegro',
-    aboutEyebrow:'KIM JESTEŚMY', aboutTitle2:'przypadkowych', aboutTitle3:'rzeczy.', aboutP1:'Tworzymy praktyczne akcesoria, które rozwiązują konkretne problemy i pomagają lepiej zorganizować przestrzeń.', aboutP2:'Łączymy własne projekty, druk 3D i dbałość o funkcjonalność. Każdy produkt ma mieć realne zastosowanie.', idea:'Masz pomysł? Porozmawiajmy',
+    aboutEyebrow:"Druk 3D w Jarocinie", aboutTitle2:'przypadkowych', aboutTitle3:'rzeczy.', aboutP1:"W Jarocinie projektujemy i drukujemy w technologii FDM uchwyty, organizery i akcesoria do domu i warsztatu. Nasze własne produkty znajdziesz w katalogu powyżej.", aboutP2:"Dla klientów z Jarocina i okolic drukujemy też na zamówienie z gotowego pliku 3D. Jeśli masz tylko pomysł, zaprojektujemy model na podstawie szkicu i wymiarów.", idea:"Zapytaj o wycenę",
     manualTitle:'Instrukcje i', manualTitle2:'bezpieczeństwo', manualText:'Instrukcje użytkowania i ważne informacje dotyczące produktów 3D STEGER.',
-    contactEyebrow:'MASZ PYTANIE?', question:'Porozmawiajmy', talk:'o Twoim pomyśle.', contactText:'Potrzebujesz pomocy, szukasz konkretnego rozwiązania lub masz pomysł na nowy produkt? Napisz do nas.'
+    contactEyebrow:'MASZ PYTANIE?', question:'Porozmawiajmy', talk:'o Twoim pomyśle.', contactText:"Wyślij plik 3D lub szkic z wymiarami. Napisz, ile sztuk potrzebujesz i do czego posłuży wydruk."
   },
   en: {
     aboutTitle1:'We don’t print', 
@@ -48,9 +48,9 @@ const translations = {
     trust1:'Practical designs', trust2:'3D printing', trust3:'Proven solutions', trust4:'Made in Poland',
     productsTitle1:'PRODUCTS THAT', productsTitle2:'MAKE EVERYDAY WORK EASIER', intro:'Functional accessories, mounts and organisers. Choose a product to view its offer on Allegro.',
     search:'Search products...', empty:'No products found.', buy:'Buy on Allegro',
-    aboutEyebrow:'WHO WE ARE', aboutTitle2:'random', aboutTitle3:'things.', aboutP1:'We create practical accessories that solve real problems and help keep your space organised.', aboutP2:'We combine original designs, 3D printing and a focus on functionality. Every product should have a real purpose.', idea:'Have an idea? Let’s talk',
+    aboutEyebrow:"3D printing in Jarocin", aboutTitle2:'random', aboutTitle3:'things.', aboutP1:"We design and print holders, organisers and accessories for homes and workshops in Jarocin, Poland, using FDM technology. Browse our own products above.", aboutP2:"For customers in and around Jarocin, we print from your 3D file or design a model from a sketch and measurements.", idea:"Request a quote",
     manualTitle:'Instructions &', manualTitle2:'safety', manualText:'User manuals and important information about 3D STEGER products.',
-    contactEyebrow:'HAVE A QUESTION?', question:'Let’s talk', talk:'about your idea.', contactText:'Need help, looking for a specific solution or have an idea for a new product? Get in touch.'
+    contactEyebrow:'HAVE A QUESTION?', question:'Let’s talk', talk:'about your idea.', contactText:"Email your 3D file or a dimensioned sketch. Tell us how many parts you need and how you plan to use them."
   },
   cs: {
     aboutTitle1:'Netiskneme', 
@@ -71,9 +71,9 @@ const translations = {
     trust1:'Praktické návrhy', trust2:'3D tisk', trust3:'Ověřená řešení', trust4:'Vyrobeno v Polsku',
     productsTitle1:'PRODUKTY, KTERÉ', productsTitle2:'USNADŇUJÍ KAŽDODENNÍ PRÁCI', intro:'Praktické příslušenství, držáky a organizéry. Vyberte produkt a přejděte na nabídku na Allegro.',
     search:'Hledat produkt...', empty:'Nebyly nalezeny žádné produkty.', buy:'Koupit na Allegro',
-    aboutEyebrow:'KDO JSME', aboutTitle2:'náhodné', aboutTitle3:'věci.', aboutP1:'Vytváříme praktické příslušenství, které řeší konkrétní problémy a pomáhá lépe uspořádat prostor.', aboutP2:'Spojujeme vlastní návrhy, 3D tisk a důraz na funkčnost. Každý produkt musí mít skutečné využití.', idea:'Máte nápad? Promluvme si',
+    aboutEyebrow:"3D tisk v Jarocině", aboutTitle2:'náhodné', aboutTitle3:'věci.', aboutP1:"V polském Jarocině navrhujeme a tiskneme technologií FDM držáky, organizéry a doplňky do domácnosti i dílny. Naše výrobky najdete v katalogu výše.", aboutP2:"Pro zákazníky z Jarocina a okolí tiskneme na zakázku z dodaného 3D souboru. Podle náčrtu a rozměrů vám také navrhneme model.", idea:"Požádat o cenovou nabídku",
     manualTitle:'Návody a', manualTitle2:'bezpečnost', manualText:'Návody k použití a důležité informace o produktech 3D STEGER.',
-    contactEyebrow:'MÁTE DOTAZ?', question:'Promluvme si', talk:'o vašem nápadu.', contactText:'Potřebujete pomoc, hledáte konkrétní řešení nebo máte nápad na nový produkt? Napište nám.'
+    contactEyebrow:'MÁTE DOTAZ?', question:'Promluvme si', talk:'o vašem nápadu.', contactText:"Pošlete nám 3D soubor nebo náčrt s rozměry. Uveďte počet kusů a účel použití."
   },
   sk: {
     aboutTitle1:'Netlačíme', 
@@ -94,9 +94,9 @@ const translations = {
     trust1:'Praktické návrhy', trust2:'3D tlač', trust3:'Overené riešenia', trust4:'Vyrobené v Poľsku',
     productsTitle1:'PRODUKTY, KTORÉ', productsTitle2:'UĽAHČUJÚ KAŽDODENNÚ PRÁCU', intro:'Praktické príslušenstvo, držiaky a organizéry. Vyberte produkt a prejdite na ponuku na Allegro.',
     search:'Hľadať produkt...', empty:'Nenašli sa žiadne produkty.', buy:'Kúpiť na Allegro',
-    aboutEyebrow:'KTO SME', aboutTitle2:'náhodné', aboutTitle3:'veci.', aboutP1:'Vytvárame praktické príslušenstvo, ktoré rieši konkrétne problémy a pomáha lepšie usporiadať priestor.', aboutP2:'Spájame vlastné návrhy, 3D tlač a dôraz na funkčnosť. Každý produkt má mať skutočné využitie.', idea:'Máte nápad? Porozprávajme sa',
+    aboutEyebrow:"3D tlač v Jarocine", aboutTitle2:'náhodné', aboutTitle3:'veci.', aboutP1:"V poľskom Jarocine navrhujeme a tlačíme technológiou FDM držiaky, organizéry a doplnky do domácnosti aj dielne. Naše výrobky nájdete v katalógu vyššie.", aboutP2:"Pre zákazníkov z Jarocina a okolia tlačíme na objednávku z dodaného 3D súboru. Podľa náčrtu a rozmerov vám navrhneme aj model.", idea:"Požiadať o cenovú ponuku",
     manualTitle:'Návody a', manualTitle2:'bezpečnosť', manualText:'Návody na používanie a dôležité informácie o produktoch 3D STEGER.',
-    contactEyebrow:'MÁTE OTÁZKU?', question:'Porozprávajme sa', talk:'o vašom nápade.', contactText:'Potrebujete pomoc, hľadáte konkrétne riešenie alebo máte nápad na nový produkt? Napíšte nám.'
+    contactEyebrow:'MÁTE OTÁZKU?', question:'Porozprávajme sa', talk:'o vašom nápade.', contactText:"Pošlite nám 3D súbor alebo náčrt s rozmermi. Uveďte počet kusov a účel použitia."
   },
   hu: {
     aboutTitle1:'Nem nyomtatunk', 
@@ -117,9 +117,9 @@ const translations = {
     trust1:'Praktikus tervek', trust2:'3D nyomtatás', trust3:'Bevált megoldások', trust4:'Lengyel gyártás',
     productsTitle1:'TERMÉKEK, AMELYEK', productsTitle2:'MEGKÖNNYÍTIK A MINDENNAPOKAT', intro:'Praktikus kiegészítők, tartók és rendszerezők. Válasszon terméket, és tekintse meg az Allegro ajánlatát.',
     search:'Termék keresése...', empty:'Nincs találat.', buy:'Vásárlás az Allegro-n',
-    aboutEyebrow:'KIK VAGYUNK', aboutTitle2:'véletlenszerű', aboutTitle3:'dolgokat.', aboutP1:'Praktikus kiegészítőket készítünk, amelyek konkrét problémákat oldanak meg és segítenek a tér rendezésében.', aboutP2:'Saját terveket, 3D nyomtatást és funkcionalitást ötvözünk. Minden terméknek valódi célt kell szolgálnia.', idea:'Van egy ötlete? Beszéljünk',
+    aboutEyebrow:"3D nyomtatás Jarocinban", aboutTitle2:'véletlenszerű', aboutTitle3:'dolgokat.', aboutP1:"A lengyelországi Jarocinban tartókat, rendszerezőket és kiegészítőket tervezünk és nyomtatunk FDM technológiával otthonok és műhelyek számára. Saját termékeink a fenti katalógusban találhatók.", aboutP2:"Jarocin és környéke ügyfeleinek kész 3D fájlból is nyomtatunk, vagy méretezett vázlat alapján modellt tervezünk.", idea:"Árajánlatkérés",
     manualTitle:'Útmutatók és', manualTitle2:'biztonság', manualText:'Használati útmutatók és fontos információk a 3D STEGER termékekről.',
-    contactEyebrow:'KÉRDÉSE VAN?', question:'Beszéljünk', talk:'az ötletéről.', contactText:'Segítségre van szüksége, konkrét megoldást keres, vagy új termékötlete van? Írjon nekünk.'
+    contactEyebrow:'KÉRDÉSE VAN?', question:'Beszéljünk', talk:'az ötletéről.', contactText:"Küldje el a 3D fájlt vagy a méretezett vázlatot. Írja meg a kívánt darabszámot és a felhasználás célját."
   }
 }
 
@@ -184,7 +184,7 @@ function HomePage({lang,onChange}) {
     </header>
     <main>
       <section className="trust-strip"><div><Wrench/><span>{t.trust1}</span></div><div><Printer/><span>{t.trust2}</span></div><div><Package/><span>{t.trust3}</span></div><div><Box/><span>{t.trust4}</span></div></section>
-      <section className="products-section" id="sklep"><div className="section-head"><div><h2>{t.productsTitle1}<br/><em>{t.productsTitle2}</em></h2></div><p>{t.intro}</p></div>
+      <section className="products-section" id="sklep"><div className="section-head"><div><h1>{t.productsTitle1}<br/><em>{t.productsTitle2}</em></h1></div><p>{t.intro}</p></div>
         <div className="shop-tools"><div className="filters">{categories.map(c=><button key={c} className={category===c?'filter active':'filter'} onClick={()=>setCategory(c)}>{categoryNames[lang][c]||c}</button>)}</div><label className="search"><Search size={17}/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder={t.search}/></label></div>
         <div className="product-grid">{filtered.map((p,i)=><article className="product-card" key={p.id}><div className="product-image">{p.image?<img src={p.image} alt={p.name}/>:<div className="product-placeholder"><Package size={42}/><span>3D STEGER</span></div>}<span className="product-number">{String(i+1).padStart(2,'0')}</span></div><div className="product-info"><div className="product-category">{categoryNames[lang][p.category]||p.category}</div><h3>{p.name}</h3>{p.description&&<p>{p.description}</p>}<div className="product-bottom"><span className="price">{p.price.toLocaleString('pl-PL',{minimumFractionDigits:2,maximumFractionDigits:2})} zł</span><a className="allegro-link" href={p.allegroUrl} target="_blank" rel="noreferrer">{t.buy} <ArrowUpRight size={16}/></a></div></div></article>)}</div>
         {filtered.length===0&&<div className="empty">{t.empty}</div>}
