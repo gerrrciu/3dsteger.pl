@@ -25,7 +25,7 @@ const translations = {
     trust1:'Praktyczne projekty', trust2:'Druk 3D', trust3:'Sprawdzone rozwiązania', trust4:'Produkcja w Polsce',
     productsTitle1:'PRODUKTY, KTÓRE', productsTitle2:'UŁATWIAJĄ CODZIENNĄ PRACĘ', intro:'Funkcjonalne akcesoria, uchwyty i organizery. Wybierz produkt i przejdź do oferty na Allegro.',
     search:'Szukaj produktu...', empty:'Nie znaleziono produktów.', buy:'Kup na Allegro',
-    aboutEyebrow:"Druk 3D w Jarocinie", aboutTitle2:'przypadkowych', aboutTitle3:'rzeczy.', aboutP1:"W Jarocinie projektujemy i drukujemy w technologii FDM uchwyty, organizery i akcesoria do domu i warsztatu. Nasze własne produkty znajdziesz w katalogu powyżej.", aboutP2:"Dla klientów z Jarocina i okolic drukujemy też na zamówienie z gotowego pliku 3D. Jeśli masz tylko pomysł, zaprojektujemy model na podstawie szkicu i wymiarów.", idea:"Zapytaj o wycenę",
+    aboutEyebrow:"Druk 3D w Jarocinie", aboutTitle2:'przypadkowych', aboutTitle3:'rzeczy.', aboutP1:"Projektujemy i drukujemy w technologii FDM uchwyty, organizery i akcesoria do domu i warsztatu. Nasze własne produkty znajdziesz w katalogu powyżej.", aboutP2:"Drukujemy też na zamówienie z gotowego pliku 3D. Jeśli masz tylko pomysł, zaprojektujemy model na podstawie szkicu i wymiarów.", idea:"Zapytaj o wycenę",
     manualTitle:'Instrukcje i', manualTitle2:'bezpieczeństwo', manualText:'Instrukcje użytkowania i ważne informacje dotyczące produktów 3D STEGER.',
     contactEyebrow:'MASZ PYTANIE?', question:'Porozmawiajmy', talk:'o Twoim pomyśle.', contactText:"Wyślij plik 3D lub szkic z wymiarami. Napisz, ile sztuk potrzebujesz i do czego posłuży wydruk."
   },
