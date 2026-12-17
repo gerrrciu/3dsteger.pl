@@ -1,3 +1,4 @@
+import Gallery, { galleryLabels } from './Gallery'
 import ManualGrid from './ManualGrid'
 import { useMemo, useState } from 'react'
 import products from './data/products.json'
@@ -144,7 +145,7 @@ function InstructionsPage({lang,onChange}) {
     <div className="topline"><span>{t.top1}</span><span>{t.top2}</span></div>
     <header className="header">
       <a className="brand brand-symbol" href="/" aria-label="3D STEGER – homepage"><span className="brand-mark"><img src="/logo-3dsteger.svg" alt="3D STEGER"/></span></a>
-      <nav className={mobileOpen?'nav open':'nav'}><a href="/#sklep" onClick={()=>setMobileOpen(false)}>{t.shop}</a><a href="/#onas" onClick={()=>setMobileOpen(false)}>{t.aboutNav}</a><a href="/instrukcje/" onClick={()=>setMobileOpen(false)}>{t.instructions}</a><a href="/#kontakt" onClick={()=>setMobileOpen(false)}>{t.contact}</a></nav>
+      <nav className={mobileOpen?'nav open':'nav'}><a href="/#sklep" onClick={()=>setMobileOpen(false)}>{t.shop}</a><a href="/#onas" onClick={()=>setMobileOpen(false)}>{t.aboutNav}</a><a href="/#galeria" onClick={()=>setMobileOpen(false)}>{galleryLabels[lang][0]}</a><a href="/instrukcje/" onClick={()=>setMobileOpen(false)}>{t.instructions}</a><a href="/#kontakt" onClick={()=>setMobileOpen(false)}>{t.contact}</a></nav>
       <LanguagePicker lang={lang} onChange={onChange}/><a className="header-cta" href="/#sklep">{t.discover} <ArrowUpRight size={16}/></a>
       <button className="mobile-toggle" onClick={()=>setMobileOpen(!mobileOpen)} aria-label="Menu">{mobileOpen?<X/>:<Menu/>}</button>
     </header>
@@ -178,7 +179,7 @@ function HomePage({lang,onChange}) {
     <div className="topline"><span>{t.top1}</span><span>{t.top2}</span></div>
     <header className="header">
       <a className="brand brand-symbol" href="/" aria-label="3D STEGER – homepage"><span className="brand-mark"><img src="/logo-3dsteger.svg" alt="3D STEGER"/></span></a>
-      <nav className={mobileOpen?'nav open':'nav'}><a href="#sklep" onClick={()=>setMobileOpen(false)}>{t.shop}</a><a href="#onas" onClick={()=>setMobileOpen(false)}>{t.aboutNav}</a><a href="/instrukcje/" onClick={()=>setMobileOpen(false)}>{t.instructions}</a><a href="#kontakt" onClick={()=>setMobileOpen(false)}>{t.contact}</a></nav>
+      <nav className={mobileOpen?'nav open':'nav'}><a href="#sklep" onClick={()=>setMobileOpen(false)}>{t.shop}</a><a href="#onas" onClick={()=>setMobileOpen(false)}>{t.aboutNav}</a><a href="/#galeria" onClick={()=>setMobileOpen(false)}>{galleryLabels[lang][0]}</a><a href="/instrukcje/" onClick={()=>setMobileOpen(false)}>{t.instructions}</a><a href="#kontakt" onClick={()=>setMobileOpen(false)}>{t.contact}</a></nav>
       <LanguagePicker lang={lang} onChange={onChange}/><a className="header-cta" href="#sklep">{t.discover} <ArrowUpRight size={16}/></a>
       <button className="mobile-toggle" onClick={()=>setMobileOpen(!mobileOpen)} aria-label="Menu">{mobileOpen?<X/>:<Menu/>}</button>
     </header>
@@ -190,6 +191,7 @@ function HomePage({lang,onChange}) {
         {filtered.length===0&&<div className="empty">{t.empty}</div>}
       </section>
       <section className="about" id="onas"><div className="about-image"><img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1100&q=85" alt="Product design and workshop"/></div><div className="about-copy"><div className="eyebrow">{t.aboutEyebrow}</div><h2>{t.aboutTitle1}<br/>{t.aboutTitle2} <em>{t.aboutTitle3}</em></h2><p>{t.aboutP1}</p><p>{t.aboutP2}</p><a className="text-link" href="#kontakt">{t.idea} <ArrowRight size={17}/></a></div></section>
+      <Gallery lang={lang} products={products}/>
       <a className="manuals manuals-link" id="instrukcje" href="/instrukcje/" aria-label={t.instructions}><div><div className="eyebrow">{t.zone}</div><h2>{t.manualTitle} <em>{t.manualTitle2}</em></h2><p>{t.manualText}</p></div></a>
       <section className="contact" id="kontakt"><div><div className="eyebrow">{t.contactEyebrow}</div><h2>{t.question}<br/><em>{t.talk}</em></h2></div><div className="contact-right"><p>{t.contactText}</p><div className="contact-actions"><a className="btn-primary" href="mailto:3dsteger@gmail.com">{t.write} <ArrowUpRight size={17}/></a><a className="btn-primary contact-whatsapp" href="https://wa.me/48665183331" rel="noreferrer">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
@@ -204,7 +206,16 @@ function HomePage({lang,onChange}) {
 
 function App() {
   const [lang,setLang]=useState(()=> {
-    try { const saved=localStorage.getItem('3dsteger-language'); return translations[saved]?saved:'pl' } catch { return 'pl' }
+    const supported = Object.keys(translations)
+    try {
+      const saved = localStorage.getItem('3dsteger-language')
+      if (supported.includes(saved)) return saved
+    } catch {}
+    for (const locale of navigator.languages?.length ? navigator.languages : [navigator.language]) {
+      const code = locale?.toLowerCase().split('-')[0]
+      if (supported.includes(code)) return code
+    }
+    return 'pl'
   })
   const changeLanguage=(next)=>{
     if(!translations[next]) return

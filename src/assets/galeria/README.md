@@ -1,0 +1,1 @@
+Dodaj tutaj zdjęcia JPG, PNG, WebP lub AVIF, np. 001 [Uchwyt do akumulatora Milwaukee M12].jpg. Numer ustala kolejność, tekst w nawiasach kwadratowych jest podpisem. Po dodaniu pierwszego zdjęcia znikną trzy przykłady z katalogu.
