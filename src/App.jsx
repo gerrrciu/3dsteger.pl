@@ -1,3 +1,4 @@
+import Counters from './Counters'
 import Gallery, { galleryLabels } from './Gallery'
 import ManualGrid from './ManualGrid'
 import { useMemo, useState } from 'react'
@@ -163,6 +164,7 @@ function InstructionsPage({lang,onChange}) {
       </section>
       <p className="instructions-note">{t.missing} <a href="mailto:3dsteger@gmail.com?subject=Product%20manual">{t.write}.</a></p>
     </section></main>
+    <Counters lang={lang}/>
     <footer><a className="brand brand-symbol" href="/" aria-label="3D STEGER – homepage"><span className="brand-mark"><img src="/logo-3dsteger.svg" alt="3D STEGER"/></span></a><span>© {new Date().getFullYear()} 3D STEGER. {t.rights}</span><a href="mailto:3dsteger@gmail.com">{t.contact.toUpperCase()}</a><a href="/">{t.home} ↑</a></footer>
   </div>
 }
@@ -200,6 +202,7 @@ function HomePage({lang,onChange}) {
         </svg>WhatsApp
       </a><a className="contact-email" href="mailto:3dsteger@gmail.com">3dsteger@gmail.com</a></div></div></section>
     </main>
+    <Counters lang={lang}/>
     <footer><a className="brand brand-symbol" href="/" aria-label="3D STEGER – homepage"><span className="brand-mark"><img src="/logo-3dsteger.svg" alt="3D STEGER"/></span></a><span>© {new Date().getFullYear()} 3D STEGER. {t.rights}</span><a href="mailto:3dsteger@gmail.com">{t.contact.toUpperCase()}</a><a href="#top" onClick={()=>window.scrollTo({top:0,behavior:'smooth'})}>{t.home} ↑</a></footer>
   </div>
 }
