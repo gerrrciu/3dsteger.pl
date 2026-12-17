@@ -191,7 +191,12 @@ function HomePage({lang,onChange}) {
       </section>
       <section className="about" id="onas"><div className="about-image"><img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1100&q=85" alt="Product design and workshop"/></div><div className="about-copy"><div className="eyebrow">{t.aboutEyebrow}</div><h2>{t.aboutTitle1}<br/>{t.aboutTitle2} <em>{t.aboutTitle3}</em></h2><p>{t.aboutP1}</p><p>{t.aboutP2}</p><a className="text-link" href="#kontakt">{t.idea} <ArrowRight size={17}/></a></div></section>
       <a className="manuals manuals-link" id="instrukcje" href="/instrukcje/" aria-label={t.instructions}><div><div className="eyebrow">{t.zone}</div><h2>{t.manualTitle} <em>{t.manualTitle2}</em></h2><p>{t.manualText}</p></div></a>
-      <section className="contact" id="kontakt"><div><div className="eyebrow">{t.contactEyebrow}</div><h2>{t.question}<br/><em>{t.talk}</em></h2></div><div className="contact-right"><p>{t.contactText}</p><div className="contact-actions"><a className="btn-primary" href="mailto:3dsteger@gmail.com">{t.write} <ArrowUpRight size={17}/></a><a className="contact-email" href="mailto:3dsteger@gmail.com">3dsteger@gmail.com</a></div></div></section>
+      <section className="contact" id="kontakt"><div><div className="eyebrow">{t.contactEyebrow}</div><h2>{t.question}<br/><em>{t.talk}</em></h2></div><div className="contact-right"><p>{t.contactText}</p><div className="contact-actions"><a className="btn-primary" href="mailto:3dsteger@gmail.com">{t.write} <ArrowUpRight size={17}/></a><a className="btn-primary contact-whatsapp" href="https://wa.me/48665183331" rel="noreferrer">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path stroke="currentColor" strokeWidth="1.8" d="M3.3 17A10 10 0 1 1 7 20.7L2 22Z"/>
+          <path fill="currentColor" d="M8 6.3c-.7 0-1.8 1.4-1.8 2.8 0 3.2 5.3 8.6 9 8.6 1.5 0 2.9-1 2.9-2.7 0-.3-.2-.5-.5-.6l-2.6-1.2c-.3-.1-.5 0-.7.3l-1 1.2c-1.6-.6-3.1-2-3.8-3.5l.9-1.2c.2-.3.2-.5.1-.8L9.4 6.7c-.2-.5-.6-.4-1.4-.4Z"/>
+        </svg>WhatsApp
+      </a><a className="contact-email" href="mailto:3dsteger@gmail.com">3dsteger@gmail.com</a></div></div></section>
     </main>
     <footer><a className="brand brand-symbol" href="/" aria-label="3D STEGER – homepage"><span className="brand-mark"><img src="/logo-3dsteger.svg" alt="3D STEGER"/></span></a><span>© {new Date().getFullYear()} 3D STEGER. {t.rights}</span><a href="mailto:3dsteger@gmail.com">{t.contact.toUpperCase()}</a><a href="#top" onClick={()=>window.scrollTo({top:0,behavior:'smooth'})}>{t.home} ↑</a></footer>
   </div>
