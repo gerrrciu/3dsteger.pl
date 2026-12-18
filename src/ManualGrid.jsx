@@ -20,7 +20,7 @@ export default function ManualGrid({ lang, t, products }) {
     const product = products.find(p => p.id === manual.id)
     const title = manual[lang] || product?.name || manual.en
     const index = normalize([product?.name, ...Object.values(manual)].join(' '))
-    return { ...manual, title, index }
+    return { ...manual, title, index, image: product?.image }
   }).filter(card => words.every(word => card.index.includes(word)))
     .sort((a,b) => a.title.localeCompare(b.title, lang, { sensitivity: 'base', numeric: true }))
 
@@ -32,10 +32,14 @@ export default function ManualGrid({ lang, t, products }) {
       <output>{cards.length} / {manuals.length}</output>
     </label>
     <div className="manual-grid">
-      {cards.map(({ id, file, title }) => (
+      {cards.map(({ id, file, title, image }) => (
         <article className="manual-card manual-card-languages" key={id}>
           <div className="manual-card-product-image">
-            <img src={`/manual-images/${id}.webp`} loading="lazy" alt=""/>
+            <img src={id === '19115253990' && image ? image : `/manual-images/${id}.webp`}
+              loading="lazy" alt="" onError={({ currentTarget }) => {
+                if (image && currentTarget.getAttribute('src') !== image) currentTarget.src = image
+                else currentTarget.hidden = true
+              }}/>
           </div>
           <div className="manual-card-copy">
             <span><Download size={14} aria-hidden="true"/> PDF / {languages[lang]}</span>
