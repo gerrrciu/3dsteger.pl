@@ -215,5 +215,31 @@
     "allegroUrl": "https://allegro.pl/oferta/19115253990?utm_medium=afiliacja&utm_source=ctr_2&utm_campaign=6393ca80-f614-4c52-af88-220c26b085be&utm_content=7da3b0d531dc",
     "offerId": "19115253990",
     "ean": "5908106413104"
+  },
+  {
+    "id": "18587732222",
+    "name": "Zestaw pomarańczowych uchwytów stolarskich do korpusów T i 90° – 16 mm, 6 szt.",
+    "category": "Meble",
+    "description": "EAN 5908106413005",
+    "price": 22.5,
+    "currency": "PLN",
+    "stock": 0,
+    "image": "/manual-images/18587732222.svg",
+    "allegroUrl": "https://allegro.pl/oferta/zestaw-uchwytow-stolarskich-do-korpusow-t-90-stopni-montaz-mebli-16mm-6el-18587732222?utm_medium=afiliacja&utm_source=ctr_2&utm_campaign=6393ca80-f614-4c52-af88-220c26b085be&utm_content=7da3b0d531dc",
+    "offerId": "18587732222",
+    "ean": "5908106413005"
+  },
+  {
+    "id": "18208096616",
+    "name": "Pionki do poziomowania laserowego – 16 obciążonych wzorników z pudełkiem",
+    "description": "Do szafek, innych mebli i elementów montażowych. EAN 5907333398499",
+    "category": "Montaż i budowa",
+    "price": 79,
+    "currency": "PLN",
+    "stock": 0,
+    "image": "https://a.allegroimg.com/s720/1140b3/98b78f3a4c63b17d166c0c5cb191/Pionky-Vzorkovniky-sada-na-laserove-vyrovnavanie-s-zatazou-KRABICKA",
+    "allegroUrl": "https://allegro.pl/oferta/pionki-wzorniki-zestaw-do-poziomowania-laserowego-z-obciazeniem-pudelko-18208096616?utm_medium=afiliacja&utm_source=ctr_2&utm_campaign=6393ca80-f614-4c52-af88-220c26b085be&utm_content=7da3b0d531dc",
+    "offerId": "18208096616",
+    "ean": "5907333398499"
   }
 ]

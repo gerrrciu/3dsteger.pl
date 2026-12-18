@@ -120,5 +120,35 @@
     "sk": "Adaptéry na pracovnú dosku a iné systémy – DeWalt TSTAK V2",
     "hu": "Munkalap és más rendszerek adapterei – DeWalt TSTAK V2",
     "ean": "5908106413104"
+  },
+  {
+    "id": "packout-2x",
+    "file": "milwaukee_packout_2x_laczniki",
+    "pl": "Zestaw 2 płyt montażowych ściennych do Milwaukee PACKOUT z łącznikami",
+    "en": "Two Milwaukee PACKOUT wall plates with connectors",
+    "cs": "Sada 2 nástěnných desek pro Milwaukee PACKOUT se spojkami",
+    "sk": "Súprava 2 nástenných dosiek pre Milwaukee PACKOUT so spojkami",
+    "hu": "2 db Milwaukee PACKOUT fali rögzítőlap összekötőkkel",
+    "model": "4932480621",
+    "offers": "17586561093 17301055438"
+  },
+  {
+    "id": "18587732222",
+    "file": "uchwyty_stolarskie_16mm",
+    "pl": "Zestaw uchwytów stolarskich do korpusów 16 mm – pomarańczowe",
+    "en": "Cabinet assembly jigs – 16 mm, orange",
+    "cs": "Oranžové přípravky na montáž korpusů – 16 mm",
+    "sk": "Oranžové prípravky na montáž korpusov – 16 mm",
+    "hu": "Narancssárga korpuszszerelő sablonok – 16 mm",
+    "ean": "5908106413005"
+  },
+  {
+    "id": "18208096616",
+    "file": "pionki_laserowe",
+    "ean": "5907333398499",
+    "en": "Laser levelling targets – 16 weighted targets with box",
+    "cs": "Terčíky pro laserové vyrovnávání – 16 ks s krabičkou",
+    "sk": "Terčíky na laserové vyrovnávanie – 16 ks so škatuľkou",
+    "hu": "Céljelölők lézeres szintezéshez – 16 db tárolódobozzal"
   }
 ]

@@ -35,7 +35,7 @@ export default function ManualGrid({ lang, t, products }) {
       {cards.map(({ id, file, title, image }) => (
         <article className="manual-card manual-card-languages" key={id}>
           <div className="manual-card-product-image">
-            <img src={id === '19115253990' && image ? image : `/manual-images/${id}.webp`}
+            <img src={['19115253990','18587732222','18208096616'].includes(id) && image ? image : `/manual-images/${id}.webp`}
               loading="lazy" alt="" onError={({ currentTarget }) => {
                 if (image && currentTarget.getAttribute('src') !== image) currentTarget.src = image
                 else currentTarget.hidden = true
