@@ -138,13 +138,54 @@ function LanguagePicker({ lang, onChange }) {
   </div>
 }
 
-function VisitCounter({lang}) {
-  const labels = {pl:'Licznik odwiedzin', en:'Page views', cz:'Počet zobrazení', cs:'Počet zobrazení', sk:'Počet zobrazení', hu:'Oldalmegtekintések'}
-  return <a href="https://www.hitwebcounter.com/" target="_blank" rel="noopener noreferrer" style={{display:'flex'}}>
-    <img src="https://www.hitwebcounter.com/counter/counter.php?page=21532768&amp;style=0038&amp;nbdigits=5&amp;type=page"
-      alt={labels[lang] || labels.en} decoding="async" referrerPolicy="origin"
-      onError={event => {event.currentTarget.parentElement.style.display='none'}} />
-  </a>
+const footerText = {
+  pl: ['Kopiowanie i rozpowszechnianie zdjęć oraz treści bez zgody autora jest zabronione.', 'Unikalni odwiedzający (IP)', 'Wszystkie odsłony'],
+  en: ['Copying and distributing photos and content without the author’s permission is prohibited.', 'Unique visitors (IP)', 'Total page views'],
+  cs: ['Kopírování a šíření fotografií a obsahu bez souhlasu autora je zakázáno.', 'Unikátní návštěvníci (IP)', 'Celkový počet zobrazení'],
+  sk: ['Kopírovanie a šírenie fotografií a obsahu bez súhlasu autora je zakázané.', 'Unikátni návštevníci (IP)', 'Celkový počet zobrazení'],
+  hu: ['A fényképek és a tartalmak másolása és terjesztése a szerző engedélye nélkül tilos.', 'Egyedi látogatók (IP)', 'Összes oldalmegtekintés']
+}
+
+function SiteFooter({lang, home = false}) {
+  const t = translations[lang]
+  const [notice, visitors, views] = footerText[lang]
+  return <footer className="site-footer">
+    <style>{`
+      .site-footer{display:grid;grid-template-columns:1fr 2.5fr 1fr;gap:24px;background:#0b0c0d;color:#aaaeb2;font-size:13px;line-height:1.55;padding:38px 6%}
+      .site-footer .copyright{text-align:center}
+      .site-footer small{display:block;color:#91969b;font-size:12px;margin:6px 0 14px}
+      .site-footer nav,.site-footer .counts{display:flex;justify-content:center;gap:18px}
+      .site-footer nav{font-size:11px;letter-spacing:.6px}
+      .site-footer nav a:hover{color:var(--red)}
+      .site-footer address{font-style:normal;text-align:right}
+      .site-footer .counts{margin-top:10px;justify-content:flex-end;gap:12px}
+      .site-footer .counts img{display:block}
+      @media(max-width:850px){
+        .site-footer{grid-template-columns:1fr;justify-items:center;gap:18px;padding:26px 5%}
+        .site-footer address{text-align:center}
+        .site-footer .counts{justify-content:center}
+      }
+    `}</style>
+    <a className="brand brand-symbol" href="/" aria-label={t.home}><span className="brand-mark"><img src="/logo-3dsteger.svg" alt="3D STEGER"/></span></a>
+    <div className="copyright">
+      © {new Date().getFullYear()} 3D STEGER. {t.rights[0] + t.rights.slice(1).toLowerCase()}.
+      <small>{notice}</small>
+      <nav>
+        <a href="mailto:3dsteger@gmail.com">{t.contact.toUpperCase()}</a>
+        <a href={home ? '#top' : '/'} onClick={home ? () => window.scrollTo({top:0,behavior:'smooth'}) : undefined}>{t.home} ↑</a>
+      </nav>
+    </div>
+    <address>ul. Wrocławska 79b, Jarocin
+      <div className="counts">
+        {[[21532769,'ip',visitors],[21532768,'page',views]].map(([id,type,label]) =>
+          <a key={id} href="https://www.hitwebcounter.com/" target="_blank" rel="noopener noreferrer">
+            <img src={`https://www.hitwebcounter.com/counter/counter.php?page=${id}&style=0038&nbdigits=5&type=${type}`}
+              alt={label} decoding="async" referrerPolicy="origin"
+              onError={event => {event.currentTarget.parentElement.style.display='none'}} />
+          </a>)}
+      </div>
+    </address>
+  </footer>
 }
 
 function InstructionsPage({lang,onChange}) {
@@ -172,7 +213,7 @@ function InstructionsPage({lang,onChange}) {
       </section>
       <p className="instructions-note">{t.missing} <a href="mailto:3dsteger@gmail.com?subject=Product%20manual">{t.write}.</a></p>
     </section></main>
-    <footer><a className="brand brand-symbol" href="/" aria-label="3D STEGER – homepage"><span className="brand-mark"><img src="/logo-3dsteger.svg" alt="3D STEGER"/></span></a><span>© {new Date().getFullYear()} 3D STEGER. {t.rights}</span><VisitCounter lang={lang}/><a href="mailto:3dsteger@gmail.com">{t.contact.toUpperCase()}</a><a href="/">{t.home} ↑</a></footer>
+    <SiteFooter lang={lang}/>
   </div>
 }
 
@@ -209,7 +250,7 @@ function HomePage({lang,onChange}) {
         </svg>WhatsApp
       </a><a className="contact-email" href="mailto:3dsteger@gmail.com">3dsteger@gmail.com</a></div></div></section>
     </main>
-    <footer><a className="brand brand-symbol" href="/" aria-label="3D STEGER – homepage"><span className="brand-mark"><img src="/logo-3dsteger.svg" alt="3D STEGER"/></span></a><span>© {new Date().getFullYear()} 3D STEGER. {t.rights}</span><VisitCounter lang={lang}/><a href="mailto:3dsteger@gmail.com">{t.contact.toUpperCase()}</a><a href="#top" onClick={()=>window.scrollTo({top:0,behavior:'smooth'})}>{t.home} ↑</a></footer>
+    <SiteFooter lang={lang} home/>
   </div>
 }
 
