@@ -138,6 +138,15 @@ function LanguagePicker({ lang, onChange }) {
   </div>
 }
 
+function VisitCounter({lang}) {
+  const labels = {pl:'Licznik odwiedzin', en:'Page views', cz:'Počet zobrazení', cs:'Počet zobrazení', sk:'Počet zobrazení', hu:'Oldalmegtekintések'}
+  return <a href="https://www.hitwebcounter.com/" target="_blank" rel="noopener noreferrer" style={{display:'flex'}}>
+    <img src="https://www.hitwebcounter.com/counter/counter.php?page=21532768&amp;style=0038&amp;nbdigits=5&amp;type=page"
+      alt={labels[lang] || labels.en} decoding="async" referrerPolicy="origin"
+      onError={event => {event.currentTarget.parentElement.style.display='none'}} />
+  </a>
+}
+
 function InstructionsPage({lang,onChange}) {
   const t=translations[lang]
   const [mobileOpen,setMobileOpen]=useState(false)
@@ -163,7 +172,7 @@ function InstructionsPage({lang,onChange}) {
       </section>
       <p className="instructions-note">{t.missing} <a href="mailto:3dsteger@gmail.com?subject=Product%20manual">{t.write}.</a></p>
     </section></main>
-    <footer><a className="brand brand-symbol" href="/" aria-label="3D STEGER – homepage"><span className="brand-mark"><img src="/logo-3dsteger.svg" alt="3D STEGER"/></span></a><span>© {new Date().getFullYear()} 3D STEGER. {t.rights}</span><a href="mailto:3dsteger@gmail.com">{t.contact.toUpperCase()}</a><a href="/">{t.home} ↑</a></footer>
+    <footer><a className="brand brand-symbol" href="/" aria-label="3D STEGER – homepage"><span className="brand-mark"><img src="/logo-3dsteger.svg" alt="3D STEGER"/></span></a><span>© {new Date().getFullYear()} 3D STEGER. {t.rights}</span><VisitCounter lang={lang}/><a href="mailto:3dsteger@gmail.com">{t.contact.toUpperCase()}</a><a href="/">{t.home} ↑</a></footer>
   </div>
 }
 
@@ -200,7 +209,7 @@ function HomePage({lang,onChange}) {
         </svg>WhatsApp
       </a><a className="contact-email" href="mailto:3dsteger@gmail.com">3dsteger@gmail.com</a></div></div></section>
     </main>
-    <footer><a className="brand brand-symbol" href="/" aria-label="3D STEGER – homepage"><span className="brand-mark"><img src="/logo-3dsteger.svg" alt="3D STEGER"/></span></a><span>© {new Date().getFullYear()} 3D STEGER. {t.rights}</span><a href="mailto:3dsteger@gmail.com">{t.contact.toUpperCase()}</a><a href="#top" onClick={()=>window.scrollTo({top:0,behavior:'smooth'})}>{t.home} ↑</a></footer>
+    <footer><a className="brand brand-symbol" href="/" aria-label="3D STEGER – homepage"><span className="brand-mark"><img src="/logo-3dsteger.svg" alt="3D STEGER"/></span></a><span>© {new Date().getFullYear()} 3D STEGER. {t.rights}</span><VisitCounter lang={lang}/><a href="mailto:3dsteger@gmail.com">{t.contact.toUpperCase()}</a><a href="#top" onClick={()=>window.scrollTo({top:0,behavior:'smooth'})}>{t.home} ↑</a></footer>
   </div>
 }
 
