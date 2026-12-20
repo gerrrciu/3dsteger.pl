@@ -178,11 +178,9 @@ function SiteFooter({lang, home = false}) {
     <address>ul. Wrocławska 79b, Jarocin
       <div className="counts">
         {[[21532769,'ip',visitors],[21532768,'page',views]].map(([id,type,label]) =>
-          <a key={id} href="https://www.hitwebcounter.com/" target="_blank" rel="noopener noreferrer">
-            <img src={`https://www.hitwebcounter.com/counter/counter.php?page=${id}&style=0038&nbdigits=5&type=${type}`}
+          <img key={id} src={`https://www.hitwebcounter.com/counter/counter.php?page=${id}&style=0038&nbdigits=5&type=${type}`}
               alt={label} decoding="async" referrerPolicy="origin"
-              onError={event => {event.currentTarget.parentElement.style.display='none'}} />
-          </a>)}
+              onError={event => {event.currentTarget.style.display='none'}} />)}
       </div>
     </address>
   </footer>
