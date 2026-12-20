@@ -1,6 +1,6 @@
 import Gallery, { galleryLabels } from './Gallery'
 import ManualGrid from './ManualGrid'
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import products from './data/products.json'
 import { TriangleAlert, ArrowRight, ArrowUpRight, Box, Search, Menu, X, Wrench, Package, Printer } from 'lucide-react'
 
@@ -146,6 +146,115 @@ const footerText = {
   hu: ['A fényképek és a tartalmak másolása és terjesztése a szerző engedélye nélkül tilos.', 'Egyedi látogatók (IP)', 'Összes oldalmegtekintés']
 }
 
+const adsId = 'AW-758188849'
+const adsLabels = {
+  whatsapp: 'f3g6CJ_5-tAdELGWxOkC',
+  email: 'm9UECN-ZhNEdELGWxOkC',
+  allegro: '0rqiCOKZhNEdELGWxOkC'
+}
+const consentKey = '3dsteger-ads-v1'
+const denied = {ad_storage:'denied', ad_user_data:'denied', ad_personalization:'denied', analytics_storage:'denied'}
+let adsLoaded = false
+
+function readChoice() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(consentKey))
+    if (saved?.expires > Date.now() && typeof saved.allow === 'boolean') return saved
+  } catch {}
+  return null
+}
+
+function enableAds() {
+  if (adsLoaded) return
+  adsLoaded = true
+  window.dataLayer ||= []
+  window.gtag = function() { window.dataLayer.push(arguments) }
+  window.gtag('consent','default',denied)
+  window.gtag('consent','update',{...denied, ad_storage:'granted', ad_user_data:'granted'})
+  window.gtag('js',new Date())
+  window.gtag('config',adsId,{
+    allow_ad_personalization_signals:false, allow_google_signals:false, allow_enhanced_conversions:false
+  })
+  const tag = document.createElement('script')
+  tag.async = true
+  tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + adsId
+  document.head.appendChild(tag)
+}
+
+function disableAds() {
+  if (!adsLoaded) return
+  adsLoaded = false
+  window.gtag('consent','update',denied)
+  for (const cookie of document.cookie.split(';')) {
+    const name = cookie.trim().split('=')[0]
+    if (name.startsWith('_gcl_') || name === '_gclau') {
+      document.cookie = name + '=; Max-Age=0; Path=/'
+      document.cookie = name + '=; Max-Age=0; Path=/; Domain=3dsteger.pl'
+    }
+  }
+  window.location.reload()
+}
+
+function trackAdClick(action) {
+  if (!adsLoaded || !Object.hasOwn(adsLabels,action)) return
+  window.gtag('event','conversion',{send_to:adsId + '/' + adsLabels[action], value:0, currency:'PLN'})
+}
+
+const consentText = {
+  pl:['Ustawienia prywatności','Czy możemy mierzyć skuteczność reklam? Za Twoją zgodą Google Ads użyje cookies i otrzyma adres IP, informacje o wizycie i kliknięciach w WhatsApp, e-mail i oferty Allegro. Zgodę możesz wycofać w stopce.','Jak Google używa danych','Odrzucam','Zgadzam się'],
+  en:['Privacy settings','May we measure ad performance? With your consent Google Ads will use cookies and receive your IP address, visit details and clicks on WhatsApp, email and Allegro links. You can withdraw consent in the footer.','How Google uses data','Decline','Accept'],
+  cs:['Nastavení soukromí','Můžeme měřit účinnost reklam? S vaším souhlasem bude Google Ads používat cookies a získá vaši IP adresu, údaje o návštěvě a kliknutích na WhatsApp, e-mail a nabídky Allegro. Souhlas můžete odvolat v zápatí.','Jak Google používá data','Odmítám','Souhlasím'],
+  sk:['Nastavenia súkromia','Môžeme merať účinnosť reklám? S vaším súhlasom bude Google Ads používať cookies a získa vašu IP adresu, údaje o návšteve a kliknutiach na WhatsApp, e-mail a ponuky Allegro. Súhlas môžete odvolať v päte stránky.','Ako Google používa údaje','Odmietam','Súhlasím'],
+  hu:['Adatvédelmi beállítások','Mérhetjük a hirdetések hatékonyságát? Ha hozzájárulsz, a Google Ads sütiket használ, megkapja az IP-címedet, a látogatásod adatait és a WhatsApp-, e-mail- és Allegro-linkekre történő kattintásaidat. A hozzájárulásodat a láblécben visszavonhatod.','A Google adatkezelése','Elutasítom','Elfogadom']
+}
+
+function AdsConsent({lang}) {
+  const [choice,setChoice] = useState(readChoice)
+  const [editing,setEditing] = useState(false)
+  const [title,info,more,no,yes] = consentText[lang]
+  useEffect(()=>{
+    function sync(event) {
+      if (event.key === consentKey || event.key === null) setChoice(readChoice())
+    }
+    window.addEventListener('storage',sync)
+    return () => window.removeEventListener('storage',sync)
+  },[])
+  useEffect(()=>{
+    if (choice?.allow) enableAds()
+    else disableAds()
+    if (!choice) return
+    const timer = setInterval(()=>{
+      if (Date.now() >= choice.expires) {
+        try { localStorage.removeItem(consentKey) } catch {}
+        setChoice(null)
+      }
+    },60000)
+    return () => clearInterval(timer)
+  },[choice])
+  function choose(allow) {
+    const next = {allow, expires:Date.now()+180*86400000}
+    try { localStorage.setItem(consentKey,JSON.stringify(next)) }
+    catch { try { localStorage.removeItem(consentKey) } catch {} }
+    setChoice(next)
+    setEditing(false)
+  }
+  return <>
+    <style>{`
+      .privacy-settings{background:none;border:0;color:#ddd;text-decoration:underline;cursor:pointer;font:inherit;padding:10px}
+      .ads-choice{position:fixed;z-index:10000;bottom:14px;left:14px;width:min(420px,100vw - 28px);box-sizing:border-box;max-height:80vh;overflow:auto;text-align:left;background:#18191b;border:1px solid #494b4e;box-shadow:0 6px 32px #0008;color:#eee;font:14px/1.5 system-ui,sans-serif;padding:18px;border-radius:12px}
+      .ads-choice a{color:white;text-decoration:underline}
+      .ads-choice div{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
+      .ads-choice button{flex:1 1 105px;color:white;background:#303235;border:1px solid #777;border-radius:6px;cursor:pointer;min-height:44px;font:inherit;font-weight:600}
+      .ads-choice button:hover{border-color:var(--red)}
+    `}</style>
+    <button className="privacy-settings" onClick={()=>setEditing(true)}>{title}</button>
+    {(!choice || editing) && <div role="region" aria-label={title} className="ads-choice">
+      {info} <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noreferrer">{more}</a>
+      <div><button onClick={()=>choose(false)}>{no}</button><button onClick={()=>choose(true)}>{yes}</button></div>
+    </div>}
+  </>
+}
+
 function SiteFooter({lang, home = false}) {
   const t = translations[lang]
   const [notice, visitors, views] = footerText[lang]
@@ -170,8 +279,9 @@ function SiteFooter({lang, home = false}) {
     <div className="copyright">
       © {new Date().getFullYear()} 3D STEGER. {t.rights[0] + t.rights.slice(1).toLowerCase()}.
       <small>{notice}</small>
+      <AdsConsent lang={lang}/>
       <nav>
-        <a href="mailto:3dsteger@gmail.com">{t.contact.toUpperCase()}</a>
+        <a onClick={()=>trackAdClick('email')} href="mailto:3dsteger@gmail.com">{t.contact.toUpperCase()}</a>
         <a href={home ? '#top' : '/'} onClick={home ? () => window.scrollTo({top:0,behavior:'smooth'}) : undefined}>{t.home} ↑</a>
       </nav>
     </div>
@@ -207,9 +317,9 @@ function InstructionsPage({lang,onChange}) {
         <h2 id="instructions-safety-title"><TriangleAlert size={22} aria-hidden="true"/>{t.safetyTitle}</h2>
         <p>{t.manualSafety}</p>
         <ul>{t.safetyItems.map((item,i)=><li key={i}>{item}</li>)}</ul>
-        <div className="instructions-manufacturer"><strong>{t.manufacturerTitle}:</strong> {t.manufacturer}<br/><a href="mailto:3dsteger@gmail.com">3dsteger@gmail.com</a></div>
+        <div className="instructions-manufacturer"><strong>{t.manufacturerTitle}:</strong> {t.manufacturer}<br/><a onClick={()=>trackAdClick('email')} href="mailto:3dsteger@gmail.com">3dsteger@gmail.com</a></div>
       </section>
-      <p className="instructions-note">{t.missing} <a href="mailto:3dsteger@gmail.com?subject=Product%20manual">{t.write}.</a></p>
+      <p className="instructions-note">{t.missing} <a onClick={()=>trackAdClick('email')} href="mailto:3dsteger@gmail.com?subject=Product%20manual">{t.write}.</a></p>
     </section></main>
     <SiteFooter lang={lang}/>
   </div>
@@ -235,18 +345,18 @@ function HomePage({lang,onChange}) {
       <section className="trust-strip"><div><Wrench/><span>{t.trust1}</span></div><div><Printer/><span>{t.trust2}</span></div><div><Package/><span>{t.trust3}</span></div><div><Box/><span>{t.trust4}</span></div></section>
       <section className="products-section" id="sklep"><div className="section-head"><div><h1>{t.productsTitle1}<br/><em>{t.productsTitle2}</em></h1></div><p>{t.intro}</p></div>
         <div className="shop-tools"><div className="filters">{categories.map(c=><button key={c} className={category===c?'filter active':'filter'} onClick={()=>setCategory(c)}>{categoryNames[lang][c]||c}</button>)}</div><label className="search"><Search size={17}/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder={t.search}/></label></div>
-        <div className="product-grid">{filtered.map((p,i)=><article className="product-card" key={p.id}><div className="product-image">{p.image?<img src={p.image} alt={p.name}/>:<div className="product-placeholder"><Package size={42}/><span>3D STEGER</span></div>}<span className="product-number">{String(i+1).padStart(2,'0')}</span></div><div className="product-info"><div className="product-category">{categoryNames[lang][p.category]||p.category}</div><h3>{p.name}</h3>{p.description&&<p>{p.description}</p>}<div className="product-bottom"><a className="allegro-link" href={p.allegroUrl} target="_blank" rel="noreferrer">{t.buy} <ArrowUpRight size={16}/></a></div></div></article>)}</div>
+        <div className="product-grid">{filtered.map((p,i)=><article className="product-card" key={p.id}><div className="product-image">{p.image?<img src={p.image} alt={p.name}/>:<div className="product-placeholder"><Package size={42}/><span>3D STEGER</span></div>}<span className="product-number">{String(i+1).padStart(2,'0')}</span></div><div className="product-info"><div className="product-category">{categoryNames[lang][p.category]||p.category}</div><h3>{p.name}</h3>{p.description&&<p>{p.description}</p>}<div className="product-bottom"><a className="allegro-link" onClick={()=>trackAdClick('allegro')} href={p.allegroUrl} target="_blank" rel="noreferrer">{t.buy} <ArrowUpRight size={16}/></a></div></div></article>)}</div>
         {filtered.length===0&&<div className="empty">{t.empty}</div>}
       </section>
       <section className="about" id="onas"><div className="about-image"><img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1100&q=85" alt="Product design and workshop"/></div><div className="about-copy"><div className="eyebrow">{t.aboutEyebrow}</div><h2>{t.aboutTitle1}<br/>{t.aboutTitle2} <em>{t.aboutTitle3}</em></h2><p>{t.aboutP1}</p><p>{t.aboutP2}</p><a className="text-link" href="#kontakt">{t.idea} <ArrowRight size={17}/></a></div></section>
       <Gallery lang={lang} products={products}/>
       <a className="manuals manuals-link" id="instrukcje" href="/instrukcje/" aria-label={t.instructions}><div><div className="eyebrow">{t.zone}</div><h2>{t.manualTitle} <em>{t.manualTitle2}</em></h2><p>{t.manualText}</p></div></a>
-      <section className="contact" id="kontakt"><div><div className="eyebrow">{t.contactEyebrow}</div><h2>{t.question}<br/><em>{t.talk}</em></h2></div><div className="contact-right"><p>{t.contactText}</p><div className="contact-actions"><a className="btn-primary" href="mailto:3dsteger@gmail.com">{t.write} <ArrowUpRight size={17}/></a><a className="btn-primary contact-whatsapp" href="https://wa.me/48665183331" rel="noreferrer">
+      <section className="contact" id="kontakt"><div><div className="eyebrow">{t.contactEyebrow}</div><h2>{t.question}<br/><em>{t.talk}</em></h2></div><div className="contact-right"><p>{t.contactText}</p><div className="contact-actions"><a className="btn-primary" onClick={()=>trackAdClick('email')} href="mailto:3dsteger@gmail.com">{t.write} <ArrowUpRight size={17}/></a><a className="btn-primary contact-whatsapp" onClick={()=>trackAdClick('whatsapp')} href="https://wa.me/48665183331" rel="noreferrer">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
           <path stroke="currentColor" strokeWidth="1.8" d="M3.3 17A10 10 0 1 1 7 20.7L2 22Z"/>
           <path fill="currentColor" d="M8 6.3c-.7 0-1.8 1.4-1.8 2.8 0 3.2 5.3 8.6 9 8.6 1.5 0 2.9-1 2.9-2.7 0-.3-.2-.5-.5-.6l-2.6-1.2c-.3-.1-.5 0-.7.3l-1 1.2c-1.6-.6-3.1-2-3.8-3.5l.9-1.2c.2-.3.2-.5.1-.8L9.4 6.7c-.2-.5-.6-.4-1.4-.4Z"/>
         </svg>WhatsApp
-      </a><a className="contact-email" href="mailto:3dsteger@gmail.com">3dsteger@gmail.com</a></div></div></section>
+      </a><a className="contact-email" onClick={()=>trackAdClick('email')} href="mailto:3dsteger@gmail.com">3dsteger@gmail.com</a></div></div></section>
     </main>
     <SiteFooter lang={lang} home/>
   </div>
