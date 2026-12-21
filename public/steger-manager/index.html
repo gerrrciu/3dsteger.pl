@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Dokumentacja STEGER Manager, wewnętrznego narzędzia 3D Steger do testowej obsługi zamówień w Allegro Sandbox.">
+  <link rel="canonical" href="https://3dsteger.pl/steger-manager/">
+  <title>STEGER Manager | Dokumentacja 3D Steger</title>
+  <style>
+    :root{color-scheme:dark;--bg:#141519;--panel:#1c1e24;--line:#373942;--ink:#f7f7f9;--muted:#c0c2ca;--red:#ff7973}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+    .wrap{width:min(100% - 2.5rem,58rem);margin-inline:auto}
+    header{border-bottom:1px solid var(--line);padding:1rem 0}
+    header a{color:var(--ink);font-weight:750;text-decoration:none}
+    header .slashes{color:var(--red);margin-right:.45rem}
+    main{padding-block:3.5rem}
+    h1,h2,p{margin:0}
+    h1{font-size:clamp(2.4rem,9vw,4.2rem);line-height:1.04;letter-spacing:-.055em}
+    .tag{font-size:.77rem;letter-spacing:.13em;color:var(--red);font-weight:800;text-transform:uppercase;margin-bottom:1rem}
+    .intro{margin-top:1.25rem;font-size:clamp(1.05rem,3vw,1.3rem);max-width:43rem;color:var(--muted)}
+    .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:2rem}
+    section{border:1px solid var(--line);border-radius:1rem;padding:1.25rem;background:var(--panel)}
+    h2{font-size:1.2rem;line-height:1.3;margin-bottom:.6rem}
+    section p,li,footer{color:var(--muted)}
+    ul{margin:.65rem 0 0;padding-left:1.2rem}
+    code{color:var(--ink);overflow-wrap:anywhere}
+    a{color:var(--red);text-underline-offset:.2em;overflow-wrap:anywhere}
+    a:focus-visible{outline:2px solid var(--red);outline-offset:4px}
+    footer{border-top:1px solid var(--line);padding:1rem 0 2rem;font-size:.95rem}
+    @media(max-width:41rem){.cards{grid-template-columns:1fr}main{padding-block:2.4rem}}
+  </style>
+</head>
+<body>
+  <header><div class="wrap"><a href="https://3dsteger.pl/"><span class="slashes" aria-hidden="true">///</span>3D Steger</a></div></header>
+  <main class="wrap">
+    <p class="tag">Dokumentacja integracji · Allegro Sandbox</p>
+    <h1>STEGER Manager</h1>
+    <p class="intro">Wewnętrzne narzędzie 3D Steger na Windows do przeglądania zamówień oraz przygotowywania etykiet. Opisana wersja 0.1.2 łączy się wyłącznie ze środowiskiem testowym Allegro.</p>
+    <div class="cards">
+      <section>
+        <h2>Do czego służy aplikacja</h2>
+        <p>Porządkuje testowe zamówienia, zapisuje wybrane gabaryty i skróty nazw produktów oraz pozwala potwierdzić wydruk i przygotować próbny nadruk na PDF etykiety.</p>
+      </section>
+      <section>
+        <h2>Zakres dostępu do Allegro</h2>
+        <p>Odczytuje dane konta w celu wyświetlenia loginu oraz pobiera zamówienia na żądanie użytkownika.</p>
+        <ul><li><code>allegro:api:profile:read</code></li><li><code>allegro:api:orders:read</code></li></ul>
+      </section>
+      <section>
+        <h2>Logowanie i dane</h2>
+        <p>Logowanie i zgoda odbywają się na stronie Allegro Sandbox. Aplikacja nie prosi o hasło do Allegro. Użytkownik potwierdza wyświetlony login przed importem. Historia obsługi zamówień i ustawienia są zapisywane lokalnie.</p>
+      </section>
+      <section>
+        <h2>Ograniczenia wersji testowej</h2>
+        <p>Program nie wystawia ofert, nie zmienia statusów zamówień i nie nadaje przesyłek przez API. Nie łączy się z produkcyjnym Allegro.</p>
+      </section>
+    </div>
+  </main>
+  <footer><div class="wrap">Kontakt techniczny: <a href="mailto:3dsteger@gmail.com">3dsteger@gmail.com</a></div></footer>
+</body>
+</html>
