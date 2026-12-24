@@ -279,6 +279,9 @@ function SiteFooter({lang, home = false}) {
     <div className="copyright">
       © {new Date().getFullYear()} 3D STEGER. {t.rights[0] + t.rights.slice(1).toLowerCase()}.
       <small>{notice}</small>
+      <a className="privacy-settings" href="/polityka-prywatnosci.html" hrefLang="pl" style={{display:'block',marginBottom:6}}>
+        {({pl:'Polityka prywatności',en:'Privacy policy (PL)',cs:'Zásady ochrany osobních údajů (PL)',sk:'Ochrana osobných údajov (PL)',hu:'Adatvédelmi tájékoztató (PL)'})[lang]}
+      </a>
       <AdsConsent lang={lang}/>
       <nav>
         <a onClick={()=>trackAdClick('email')} href="mailto:3dsteger@gmail.com">{t.contact.toUpperCase()}</a>
