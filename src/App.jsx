@@ -10,6 +10,7 @@ const translations = {
   pl: {
     aboutTitle1:'Nie drukujemy', 
     top1:'PRAKTYCZNE ROZWIĄZANIA DRUKOWANE W 3D', top2:'ZAPROJEKTOWANE I WYDRUKOWANE W POLSCE',
+    otherLove:'Nasza druga miłość',
     shop:'Sklep', aboutNav:'O marce', instructions:'Instrukcje', contact:'Kontakt', discover:'Zobacz ofertę',
     back:'← Wróć na stronę główną', zone:'BAZA WIEDZY', pageTitle:'Instrukcje', pageTitle2:'i bezpieczeństwo',
     pageIntro:'Znajdziesz tutaj instrukcje użytkowania oraz informacje dotyczące bezpiecznego korzystania z produktów 3D STEGER.',
@@ -33,6 +34,7 @@ const translations = {
   en: {
     aboutTitle1:'We don’t print', 
     top1:'PRACTICAL 3D-PRINTED SOLUTIONS', top2:'DESIGNED AND MADE IN POLAND',
+    otherLove:'Our other love',
     shop:'Shop', aboutNav:'About', instructions:'Instructions', contact:'Contact', discover:'Browse products',
     back:'← Back to homepage', zone:'KNOWLEDGE BASE', pageTitle:'Instructions', pageTitle2:'& safety',
     pageIntro:'Here you can find user manuals and information on how to use 3D STEGER products safely.',
@@ -56,6 +58,7 @@ const translations = {
   cs: {
     aboutTitle1:'Netiskneme', 
     top1:'PRAKTICKÁ ŘEŠENÍ Z 3D TISKU', top2:'NAVRŽENO A VYROBENO V POLSKU',
+    otherLove:'Naše druhá láska',
     shop:'Obchod', aboutNav:'O značce', instructions:'Návody', contact:'Kontakt', discover:'Prohlédnout nabídku',
     back:'← Zpět na hlavní stránku', zone:'ZÁKLADNA ZNALOSTÍ', pageTitle:'Návody', pageTitle2:'a bezpečnost',
     pageIntro:'Zde najdete návody k použití a informace o bezpečném používání produktů 3D STEGER.',
@@ -79,6 +82,7 @@ const translations = {
   sk: {
     aboutTitle1:'Netlačíme', 
     top1:'PRAKTICKÉ RIEŠENIA Z 3D TLAČE', top2:'NAVRHNUTÉ A VYROBENÉ V POĽSKU',
+    otherLove:'Naša druhá láska',
     shop:'Obchod', aboutNav:'O značke', instructions:'Návody', contact:'Kontakt', discover:'Pozrieť ponuku',
     back:'← Späť na hlavnú stránku', zone:'ZÁKLADŇA VEDOMOSTÍ', pageTitle:'Návody', pageTitle2:'a bezpečnosť',
     pageIntro:'Nájdete tu návody na používanie a informácie o bezpečnom používaní produktov 3D STEGER.',
@@ -102,6 +106,7 @@ const translations = {
   hu: {
     aboutTitle1:'Nem nyomtatunk', 
     top1:'PRAKTIKUS, 3D NYOMTATOTT MEGOLDÁSOK', top2:'LENGYELORSZÁGBAN TERVEZVE ÉS GYÁRTVA',
+    otherLove:'A másik szerelmünk',
     shop:'Webáruház', aboutNav:'Rólunk', instructions:'Útmutatók', contact:'Kapcsolat', discover:'Termékek megtekintése',
     back:'← Vissza a főoldalra', zone:'TUDÁSTÁR', pageTitle:'Útmutatók', pageTitle2:'és biztonság',
     pageIntro:'Itt találja a használati útmutatókat és a 3D STEGER termékek biztonságos használatával kapcsolatos információkat.',
@@ -299,6 +304,13 @@ function SiteFooter({lang, home = false}) {
   </footer>
 }
 
+function StegerJarocinLink({label, onClick}) {
+  return <a className="steger-jarocin" href="https://stegerjarocin.pl/" target="_blank" rel="noopener noreferrer" onClick={onClick}>
+    <strong>STEGER Jarocin <span aria-hidden="true">↗</span></strong>
+    <small>{label} <span aria-hidden="true">♥</span></small>
+  </a>
+}
+
 function InstructionsPage({lang,onChange}) {
   const t=translations[lang]
   const [mobileOpen,setMobileOpen]=useState(false)
@@ -306,7 +318,9 @@ function InstructionsPage({lang,onChange}) {
     <div className="topline"><span>{t.top1}</span><span>{t.top2}</span></div>
     <header className="header">
       <a className="brand brand-symbol" href="/" aria-label="3D STEGER – homepage"><span className="brand-mark"><img src="/logo-3dsteger.svg" alt="3D STEGER"/></span></a>
-      <nav className={mobileOpen?'nav open':'nav'}><a href="/#sklep" onClick={()=>setMobileOpen(false)}>{t.shop}</a><a href="/#onas" onClick={()=>setMobileOpen(false)}>{t.aboutNav}</a><a href="/#galeria" onClick={()=>setMobileOpen(false)}>{galleryLabels[lang][0]}</a><a href="/instrukcje/" onClick={()=>setMobileOpen(false)}>{t.instructions}</a><a href="/#kontakt" onClick={()=>setMobileOpen(false)}>{t.contact}</a></nav>
+      <nav className={mobileOpen?'nav open':'nav'}><a href="/#sklep" onClick={()=>setMobileOpen(false)}>{t.shop}</a><a href="/#onas" onClick={()=>setMobileOpen(false)}>{t.aboutNav}</a><a href="/#galeria" onClick={()=>setMobileOpen(false)}>{galleryLabels[lang][0]}</a><a href="/instrukcje/" onClick={()=>setMobileOpen(false)}>{t.instructions}</a><a href="/#kontakt" onClick={()=>setMobileOpen(false)}>{t.contact}</a>
+        <StegerJarocinLink label={t.otherLove} onClick={()=>setMobileOpen(false)}/>
+      </nav>
       <LanguagePicker lang={lang} onChange={onChange}/><a className="header-cta" href="/#sklep">{t.discover} <ArrowUpRight size={16}/></a>
       <button className="mobile-toggle" onClick={()=>setMobileOpen(!mobileOpen)} aria-label="Menu">{mobileOpen?<X/>:<Menu/>}</button>
     </header>
@@ -340,7 +354,9 @@ function HomePage({lang,onChange}) {
     <div className="topline"><span>{t.top1}</span><span>{t.top2}</span></div>
     <header className="header">
       <a className="brand brand-symbol" href="/" aria-label="3D STEGER – homepage"><span className="brand-mark"><img src="/logo-3dsteger.svg" alt="3D STEGER"/></span></a>
-      <nav className={mobileOpen?'nav open':'nav'}><a href="#sklep" onClick={()=>setMobileOpen(false)}>{t.shop}</a><a href="#onas" onClick={()=>setMobileOpen(false)}>{t.aboutNav}</a><a href="/#galeria" onClick={()=>setMobileOpen(false)}>{galleryLabels[lang][0]}</a><a href="/instrukcje/" onClick={()=>setMobileOpen(false)}>{t.instructions}</a><a href="#kontakt" onClick={()=>setMobileOpen(false)}>{t.contact}</a></nav>
+      <nav className={mobileOpen?'nav open':'nav'}><a href="#sklep" onClick={()=>setMobileOpen(false)}>{t.shop}</a><a href="#onas" onClick={()=>setMobileOpen(false)}>{t.aboutNav}</a><a href="/#galeria" onClick={()=>setMobileOpen(false)}>{galleryLabels[lang][0]}</a><a href="/instrukcje/" onClick={()=>setMobileOpen(false)}>{t.instructions}</a><a href="#kontakt" onClick={()=>setMobileOpen(false)}>{t.contact}</a>
+        <StegerJarocinLink label={t.otherLove} onClick={()=>setMobileOpen(false)}/>
+      </nav>
       <LanguagePicker lang={lang} onChange={onChange}/><a className="header-cta" href="#sklep">{t.discover} <ArrowUpRight size={16}/></a>
       <button className="mobile-toggle" onClick={()=>setMobileOpen(!mobileOpen)} aria-label="Menu">{mobileOpen?<X/>:<Menu/>}</button>
     </header>
